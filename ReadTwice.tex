@@ -1,0 +1,156 @@
+\subsection{The read-twice estimate}\label{twice}
+We will prove
+\begin{equation}\label{readbound}
+             6v+12T'\le 27L'+24Z+o(N).
+\end{equation}
+An ordinary or visible target becomes a leaf by comparison with XOR. A hidden target is recorded separately as a tag. All tests have bounded size at fixed cutoffs. The ordinary and visible values have the joint local comparison law proved above, with $o(N)$ expected edits at bounded-incidence names. High raw values have no edits. We count occurrences before substituting any of the sampled values.
+
+Of tests with no hidden slot, discard tautologies. There are only $o(N)$ others. Indeed each has a falsifying pattern of probability bounded below under independent inputs, whereas only $o(N)$ can fail in expectation after accounting for ignored tests and edits. Retain them as separate pieces. For a test with $p>0$ hidden leaves set aside each binary gate with a hidden descendant on both sides as a junction. There are $p-1$ junctions. From each hidden leaf or junction output follow the path to the next junction or root, including its side subtrees. Keep all $2p-1$ positions, even empty paths. Each piece has one incoming bit called the hole. There are $p$ bottom pieces taking hidden leaves and $p-1$ upper pieces taking junction outputs. A test with a hidden target alone needs only a single ordinary piece. Thus a tag with at least one hidden consumer saves one piece relative to twice its consumer count. The $Z$ other tags each add one piece. Dropping the same saving on untagged tests, the number $J$ of pieces satisfies
+\[
+ J\le 2L'+Z-(T'-Z)+o(N).
+\]
+Preserving the piece outputs at their sampled hole values suffices by induction from the bottom, including when the test has a hidden target.
+
+\paragraph{Local alternatives.}
+Call an ordinary variable internal if it occurs in just one piece, whether once or twice, and let $i$ count these variables. Occurrences shared between two pieces are external. Unused variables contribute only to the dimension count. For given ordinary and visible values, an external occurrence is blind if flipping just that leaf leaves the output unchanged for each hole value, or for the sole calculation without a hole. Write $f$ for the sum of external blindness probabilities in the independent model. We claim
+\[
+                         i+f\le J+o(N).
+\]
+At a center piece count its internal variables, and each variable shared with another piece whose remote occurrence is blind. Suppose two distinct variables count for some consistent assignment. Compare this assignment and the two separate flips. For any fixed hole values every other piece agrees on all three candidates. At the center a Boolean output isolates at most one candidate for each hole value, leaving a candidate with an alternative at both settings. The alternative may depend on the actual hole. This works also when both remote leaves lie in the same piece.
+
+Choose one such candidate pattern for every violating center, including all ordinary and visible labels of the center and of every piece sharing an ordinary variable with it. Keep a constant fraction with disjoint affected pieces by greedy selection. Indeed ordinary variables have incidence at most two and piece size is bounded. Shared visible labels need not be disjoint since they are never changed. Each pattern has probability bounded below up to the total edit error. In each sample, except where a switched variable is pinned, any subset of the matching switches preserves all piece outputs at the sampled hole values. This remains true at a junction because the selected changes preserve the outputs feeding it. Distinct subsets give distinct ordinary assignments. Hence there are at most $M$ unpinned matches per sample. Taking expectations proves that only $o(N)$ centers violate the count on even one assignment. Sum the resulting bound under independent values. Each external leaf contributes its blindness to the opposite center. Pinning a singleton costs one unit at its sole center regardless of its sensitivity. This proves the claim.
+
+\paragraph{Affine certificates.}
+Freeze internal and visible values. Each piece now has distinct ordinary leaves. Simplify constants treating the hole as an input. Every deleted ordinary leaf was blind. At a sampled point a certificate consists of affine equations over $\mathbb F_2$ true there, and an affine residual agreeing with the output on their common solution set. Its budget $e$ bounds the number of equations. A live flag $\ell=0$ requires the residual to be constant. Hence fixing the output costs at most $e+\ell$ equations.
+
+First consider a piece without a hole. Let $u$ count sensitive leaves at the point and let $v_a,v_b$ denote child output bits. At a literal take $(e,\ell,u)=(0,1,1)$. Negations preserve the triple. At XOR add budgets and sensitivities and take the OR of the live flags. At an AND set
+\begin{align*}
+ e&=v_b e_a+e_b+\ell_b, &
+ \ell&=v_av_b(\ell_a\lor\ell_b), &
+ u&=v_bu_a+v_au_b.
+\end{align*}
+If $b$ blocks, fix it alone. If $b$ passes but $a$ blocks, fix $a$ alone, using $e_b+\ell_b\ge1$. When both pass, fix $b$ and use the residual of $a$. In all cases $\ell\le u$ and $e+\ell\ge1$ by induction. The OR in a passing product matters. At $(x,y,z)=(1,0,0)$, fixing $z=0$ in $x\land\neg(y\land z)$ locks the right child true but leaves the output equal to $x$.
+
+With independent fair leaves, for either bit $d$,
+\[
+             \Pr[\ell=1,\ v=d]\le\Pr[v\ne d].
+\]
+Equivalently, at a majority output the locked mass covers the absolute difference of the two output probabilities. This is true at a literal. At XOR the event that both children are locked at their respective majority values contributes to a locked majority of the parent. Its probability is the product of those two masses, which bounds the product of the absolute differences. Ties give a zero difference. At AND all failures lock. Live passes have probability at most the sum of the two live-pass probabilities each multiplied by the other pass probability. By induction this is bounded by the probability of exactly one blocking child.
+
+Write $E=\mathbb E e$, $U=\mathbb E u$, and let $n_a,n_b$ count child leaves. Then $E+U$ is at most the number of leaves. Only AND needs proof. With $p=\Pr[v_a=1]$ and $q=\Pr[v_b=1]$,
+\[
+ E+U=q(E_a+U_a)+E_b+U_b+\Pr[\ell_b=1]-(1-p)U_b.
+\]
+Since $\Pr[\ell_b=1]\le2(1-q)$, the slack $(1-q)n_a$ suffices if $n_a\ge2$. For $n_a=1$, $p=1/2$ and $U_b\ge\Pr[\ell_b=1]$, so the same slack suffices.
+
+\paragraph{One adaptive hole.}
+For a bottom piece the certificate may use the sampled hole value. For an upper piece it may declare detachment, in which case the very same equations and residual work for both hole values. Write $\delta$ for this declaration, zero at the bottom. Charge the number of equations minus $\delta$ to the net budget $e$. Budget, declaration and sensitivity bound depend only on ordinary and visible values. Now $u$ bounds from above the number of leaves sensitive for at least one hole value.
+
+At the first gate with the hole as one operand use the ordinary child's budget and sensitivity, without detaching. Fixing the hole gives a constant or a signed copy, and some hole value transmits the child. Purely unary pieces cost zero. If the hole disappears use the ordinary certificate. Propagate detachment at XOR and add budgets and sensitivity bounds. At AND with the hole side $a$ and ordinary side $b$, use
+\[
+ e=v_b e_a+e_b+\ell_b-\mathbf 1_{\rm upper}(1-v_b),
+ \qquad u=v_bu_a+u_b.
+\]
+If $b$ passes, fix it, retain the certificate of $a$ and propagate its declaration. If $b$ blocks, fix it alone and detach in upper mode. The net budget is nonnegative by $e_b+\ell_b\ge1$.
+
+For upper mode the extra expected charge from the flag after subtraction is at most $1-q$. Thus $E+U\le n_a+n_b$ by the same induction. In bottom mode $E+U$ is at most the leaf count plus $1/2$. When $n_a\ge2$ use $\Pr[\ell_b=1]\le 2(1-q)$ and carry the half unit on $a$. If $n_a=1$, the hole arm costs zero and has sensitivity at most one. Now
+$\Pr[\ell_b=1]\le\min(1,2(1-q))\le 1/2+(1-q)$ suffices. These bounds do not condition independent ordinary bits on the hole value.
+
+\paragraph{Combining pieces.}
+Budget $1+e+\delta$ to fix a piece output. Starting at each test root, retain both child certificates at an attached junction, and neither at a detached one. The sum over a subtree is at most its number of positions plus its net budgets. At a detached position one omitted child position alone pays the extra unit. The same induction proves output preservation without requiring any upstream hole value of a detached piece.
+
+The simultaneous affine equations, including $i$ internal pins and exceptional pins, hold at the sample. With $d$ equations on $v$ bits they leave at least $2^{v-d}$ solutions, since a consistent equation decreases dimension by at most one. Thus
+\[
+ v\le M+i+J+\sum e+o(N).
+\]
+\paragraph{Transferring the charges.}
+Fix the simplification order before sampling. For each of $J$ pieces, the net cost is a function in $[0,B_0]$ of at most $d$ ordinary and visible bits, with $B_0,d$ bounded at fixed cutoffs. It does not use the sampled hole. The same holds for the original number of blind external leaves. It dominates the number of surviving blind leaves since simplification preserves the output under each external flip with fixed internal and visible values. One can inspect both hole settings. To average either function within a piece, resample all its external ordinary labels independently, including deleted ones. The deletion rule depends only on internal and visible bits, so averaging over a deleted label leaves the result unchanged.
+
+For precision, let $C$ be the sum of any such costs and $\bar C$ the sum of their within-piece averages. Write $\widehat{\xi}$ for the proxy vector and $\xi$ for the true vector. Suppose each marginal of $\widehat{\xi}$ on at most $d$ sites has total variation at most $\epsilon$ from uniform, and each edited site belongs to at most $D$ pieces. Write $H$ for the number of edited sites. For a uniform vector $U$,
+\[
+ \big|\mathbb E C(\xi)-\mathbb E C(U)\big|
+ \le B_0(J\epsilon+D\mathbb E H).
+\]
+Indeed a single edit affects at most $D$ costs and each expectation on $\widehat{\xi}$ differs from its uniform counterpart by at most $B_0\epsilon$. The estimate applies also to $\bar C$, which has the same support bound. Since $\mathbb E\bar C(U)=\mathbb E C(U)$ by uniform resampling, comparison of $C(\xi)$ and $\bar C(\xi)$ loses at most twice this error. Here $J=O(N)$, $\epsilon=o(1)$ and $\mathbb E H=o(N)$. High-incidence raw bits are never edited.
+
+Apply the estimate to the net cost and fix internal and visible values in the uniform model. Each remaining ordinary leaf is fair and independent within its piece. The preceding estimates give $\sum \mathbb E e\le f+L'/2+o(N)$. There is no need for independence between pieces. Consequently
+\[
+ v\le 2J+L'/2+o(N)\le (9/2)L'+4Z-2T'+o(N),
+\]
+proving~\eqref{readbound}. This separation of targets from leaves avoids having to join neighboring tests.
+
+
+\paragraph{Finite version and verification.}
+Lean proves the finite weighted version of the following estimate in \texttt{Residual.lean}. The parameters below concern the residual tests alone. Here $D$ denotes an incidence cap, independent of the precision parameter of Theorem~\ref{main}. In particular $k$ is a width bound after cutting and elimination. It may depend on the original cut scale.
+
+\begin{lemma}\label{finiteResidual}
+Consider a list of $m$ Boolean formulas in ordinary, visible and hidden inputs, with constants, negation, XOR and AND. Each formula has at most $k$ ordinary and visible occurrences together. There are $v$ ordinary bits, each occurring at most twice in the list. Count all hidden leaf occurrences as $L'$ and designate $T'$ formulas as tagged. Let $Z$ count tagged formulas with no hidden leaf. The other formulas are intended to be true.
+
+At each sample fix the visible and hidden inputs, and pin some coordinates to their sampled values. Suppose at most $2^M$ ordinary assignments respecting the pins preserve every sampled formula output. Let $P_0$ be the expected number of pins and $F_0$ the expected number of false untagged formulas. The ordinary and visible inputs differ from a proxy vector by an expected $H_0$ edits, each on a coordinate of total incidence at most $D$. Set
+\[
+ r=2k+1,\qquad d=rk,\qquad A=2^{d+1}r^2 .
+\]
+Assume that the proxy law differs from independent fair bits by at most $\epsilon\le 2^{-d-1}$ on every event on at most $d$ sites. Put
+\[
+ R=kA(M+2P_0+DH_0),\qquad
+ E=k\big((2L'+m)\epsilon+DH_0\big).
+\]
+For any integer $a\ge0$ such that $R+P_0+2E\le a$ and $2^{k+1}(F_0+DH_0)\le a$,
+\[
+           6v+12T'\le27L'+24Z+6M+30a .
+\]
+\end{lemma}
+\begin{proof}
+Discard untagged tautologies. An untagged formula without hidden leaves that remains has a falsifying pattern of probability at least $2^{-k-1}$ on the proxy. At most $DH_0$ expected failures can disappear on editing. Thus at most $a$ such formulas remain. Count them as extra targets for the estimate with all formulas retained, writing $T_0\le Z+a$ for the number of formulas without hidden leaves after deletion. If $m_0$ formulas survive, then $J+m_0=2L'+2T_0$. In particular $J\le2L'+2Z-T'+a$ since at least $T'-Z$ surviving formulas contain hidden leaves. Also $J\le2L'+m$.
+
+The neighborhood of a center contains itself and the pieces sharing an ordinary variable with it. It contains at most $r$ pieces, so each neighborhood intersects at most $r^2$ neighborhoods, including its own. A violating center has a switching pattern on at most $d$ sites, of probability at least $2^{-d-1}$ on the proxy. Select disjoint neighborhoods as above. Edits spoil at most $DH_0$ matches in expectation, and pins on ordinary coordinates spoil at most $2P_0$. At most $M$ matches survive per sample. Thus there are at most $A(M+2P_0+DH_0)$ violating centers, each counting at most $k$ variables. This gives $i+f\le J+R$.
+
+The net charge of each piece is at most $k$ by induction on the formula. Its expected sum at the sample is at most $f+L'/2+2E$ by the previous comparison, using the original blindness count. Therefore
+\[
+ v\le M+i+P_0+J+f+L'/2+2E
+ \le M+2J+L'/2+a.
+\]
+With $J\le2L'+2Z-T'+a$ this even gives the displayed bound with $18a$. The Lean proof uses separate allowances for the comparison and the blindness bound and yields $30a$. It uses integer masses with a common positive denominator. No independence of the hidden data or of the pin choices is needed.
+\end{proof}
+For fixed $k,D$, the hypotheses in the asymptotic application give $a=o(N)$ by rounding up the larger allowance. The lemma verifies the read-twice step once the residual system is supplied. The elimination and naming steps supply this system. Tagged tests preserve their sampled values, while every untagged failure must be among the omitted tests. The edited coordinates are names with at most nine occurrences each. The catalog after restoration bounds the number of assignments, including unused ordinary coordinates.
+
+\subsection{Gate accounting and conclusion}
+We show
+\begin{equation}\label{price}
+ 27L'+24Z+86Y+80P+86V\le80S+12T'+O(N/K+N/b+1)+o(N).
+\end{equation}
+Give each unknown occurrence in a remaining original prediction 60 units, except an eligible own target, which receives 26. Each prediction has at most one discounted slot. A permitted unpaired singleton receives 26 more from its ineligible source. Thus each remaining prediction receives at least 86. The auxiliary predictions are separate. Charge every consumer spent on those predictions 40 and every target spent there 6. For an unavailable private target transfer 40 from its designated consumer. For an unavailable private consumer transfer 6 from its designated slot of either kind. The total transferred is at most the spent charge by disjointness. No other transfers are made.
+
+For example, a gate used in one test and in one prediction, with its own target still in a second test, appears to need $60+27+12=99$ units at fanout two. If its target has no hidden input, its value is available and the 60 is unnecessary. Otherwise the exact piece count changes the target charge from $12$ to $-12$, giving $75$. The negative term is a saving in the count of pieces in its test. It cannot be claimed for a target with no hidden consumer.
+
+For each eligible unnamed gate put $a,d$ for its spent consumers and spent target indicator, $p,q$ for the indicators that a consumer or the target was eliminated as private, and $c,j$ for its final consumers and target indicator. Write $z\le j$ for its contribution to $Z$. Then
+\[
+       a+p+c=u,\qquad d+q+j=1-s.
+\]
+Outside the exceptional gates, either $p+q=1$ and $c+j=0$, or $p+q=0$ and $c+j\ge2$. Include the term $-12j$ on the cost side. The test charge is
+\[
+                H=40a+6d+27c+24z-12j.
+\]
+Each shared gate supplies $80(r-1)$. We check the following cases.
+\begin{itemize}
+\item A name costs 80 or 86. The latter has $r\ge3$ since $w>2$ and naming requires a prediction occurrence.
+\item An available gate needs only $H$. If eliminated, $H\le40r$ since a private target rules out a spent target, and a private consumer saves 40. If retained with $j=0$, at least two consumers remain, saving 26 against $40r$ before a possible spent target. If $j=1$ at least one remains, saving 13 against a target cost of at most 12. Thus $H\le40r\le80(r-1)$.
+\item For an unavailable gate $z=0$. We claim
+\[
+       60(r-u)+26s+H\le80(r-1)+6p+40q .
+\]
+Subtracting the transfers, the left side becomes
+\[
+       60r-20u+20s+6-13c-18j-46(p+q).
+\]
+For an eliminated gate $p+q=1$. If $s=1$, the owner has no target left in the tests, so $q=0$, $p=1$ and $u\ge1$. The term $-20u$ therefore cancels $20s$. For $s=0$ the same upper bound follows from $u\ge0$. In both cases the cost is at most $60r-40\le80(r-1)$. For a retained gate with $j=0$, use $u\ge c\ge2$ and $s\le1$. With $j=1$ use $s=0$ and $u\ge c\ge1$. All bounds fit since $r\ge2$.
+\item Even without the terminal alternatives, $60(r-u)+26s+H\le80(r-1)+66$. Indeed $H\le40u+12(1-s)$. Pay 66 extra for each exception. There are $O(G/b)+O_{K,b}(M)$ of them.
+\end{itemize}
+For $r\ge9$ even $60(r-u+1)+26+12+40u$ fits. A repeated witness or constant needs at most $60(r-u)+26+40u\le80r$. A once-read witness or a single constant slot costs at most 40. Each artificial cut costs at most 52, since its original prediction uses were omitted. Summing and cancelling transfers gives~\eqref{price}.
+
+Combining~\eqref{counts}, \eqref{names}, \eqref{readbound} and~\eqref{price} gives
+\begin{align*}
+ 6N&\le80(S-X)+6Q+O(N/K+N/k+N/b+1)+o(N)\\
+   &\le80(G-2N)-74Q+O(N/K+N/k+N/b+1)+o(N).
+\end{align*}
+Divide by $N$ and take a limsup at fixed $K,k,b$. The constants on the vanishing terms may depend on these parameters. The explicit losses have absolute coefficients at fixed $G/N$ ceiling. Only the final round pays for its stopping set. During naming, every eligible occurrence is either treated as unknown or filled from a bounded formula, including occurrences of gates that are exceptional for pricing. Thus no stopping loss is propagated through naming. Let $K,k,b$ grow. This proves Theorem~\ref{strong}.

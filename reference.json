@@ -1,0 +1,4231 @@
+{
+  "axioms": {
+    "Sparse.cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.cube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.volume": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.limited": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.live": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.fail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.pass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.credit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.forest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.prices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.joins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Research.LiveResidual.passMass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.add": [],
+    "Sparse.Affine.expand": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.close": [
+      "propext"
+    ],
+    "Sparse.Affine.widen": [],
+    "Sparse.Affine.parity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.blocked": [
+      "propext"
+    ],
+    "Sparse.Affine.transmit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.refl": [],
+    "Sparse.Affine.plusSafe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.timesSafe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.safe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.invert": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.relax": [],
+    "Sparse.Affine.blockRight": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.multCert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.counterexample": [
+      "propext"
+    ],
+    "Sparse.Affine.constM": [
+      "Quot.sound"
+    ],
+    "Sparse.Affine.leftScale": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.crossMass": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.xorTally": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.mulTally": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.correspondence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.splitMass": [
+      "Quot.sound"
+    ],
+    "Sparse.Affine.liveBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.supported": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.reserve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.timesCharge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.plusCharge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.mulBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.expected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.beginWorks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.addWorks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.mulWorks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.pieceSound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.keepPiece": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.bottom": [
+      "propext"
+    ],
+    "Sparse.Affine.nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.singleton": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.addBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.repay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.mulBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.liveSmall": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.allowance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.sumAllowance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.adaptive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.keep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.attached": [
+      "propext"
+    ],
+    "Sparse.Affine.count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.cluster": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.chainCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.allRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.forestDimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Prices.pinned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Prices.eligible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Prices.high": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Prices.witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Prices.demand": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Prices.forest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Prices.total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Elim.other": [],
+    "Sparse.Elim.fork": [
+      "propext"
+    ],
+    "Sparse.Elim.impossible": [
+      "propext"
+    ],
+    "Sparse.Elim.both": [
+      "propext"
+    ],
+    "Sparse.Elim.cons": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Elim.app": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Elim.conserve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Elim.restore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Elim.complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Elim.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.varyAppend": [
+      "propext"
+    ],
+    "Sparse.Affine.varyCongr": [
+      "propext"
+    ],
+    "Sparse.Affine.localPair": [
+      "propext"
+    ],
+    "Sparse.Affine.pairModel": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.mapModel": [],
+    "Sparse.Affine.formModel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.priceModel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.valueLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.varyOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.massModel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.timesSum": [
+      "propext"
+    ],
+    "Sparse.Affine.insensitive": [
+      "propext"
+    ],
+    "Sparse.Affine.disjointSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.flipInv": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.valLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.ordinarySens": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.holeSens": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.numLabels": [
+      "propext"
+    ],
+    "Sparse.Affine.numSites": [
+      "propext"
+    ],
+    "Sparse.Affine.varyAdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.varyConst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.varyMono": [],
+    "Sparse.Affine.localCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.combineBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.localCredit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.rateBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.clusterBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.ratesBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.sampleBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Affine.readTwice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.subEv": [
+      "propext"
+    ],
+    "Sparse.Pack.subWeight": [
+      "propext"
+    ],
+    "Sparse.Pack.subArea": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.weightAdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.weightMul": [
+      "propext"
+    ],
+    "Sparse.Pack.areaLeaves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.areaBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.signedSpec": [
+      "propext"
+    ],
+    "Sparse.Pack.unary": [
+      "propext"
+    ],
+    "Sparse.Pack.masks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.loadAdd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.loadMul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.zeroWeight": [
+      "propext"
+    ],
+    "Sparse.Pack.zeroLoad": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.weightAgree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.loadAgree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.renameLoad": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.renameEval": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.renameArea": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.renameShape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.normalize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.liftEv": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.liftWeight": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.liftArea": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.liftMark": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.inlineLoad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.inlineSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.pack": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.cutCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.slotCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.boundedForest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.weightMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.loadMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.bySource": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.spikeSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.sumRaw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.classify": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.projected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.usedBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.firstForest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.head": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.exactDemands": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.graph": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.acceptance": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.distinguish": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.rootWeights": [
+      "propext"
+    ],
+    "Sparse.Pack.treeWeights": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Pack.costSum": [
+      "propext"
+    ],
+    "Sparse.Pack.boundDemands": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.keys": [
+      "propext"
+    ],
+    "Sparse.Cut.price": [
+      "propext"
+    ],
+    "Sparse.Cut.assignment": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.predicted": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.joinValue": [
+      "propext"
+    ],
+    "Sparse.Cut.joinCost": [
+      "propext"
+    ],
+    "Sparse.Cut.semantics": [
+      "propext"
+    ],
+    "Sparse.Cut.partition": [
+      "propext"
+    ],
+    "Sparse.Cut.equations": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.localSound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.localExact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.localBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.accounting": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.exactOn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.install": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.liftChecks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.nilCost": [
+      "propext"
+    ],
+    "Sparse.Cut.part": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.noRepeat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.billSplit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.rawBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.distinct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.base": [],
+    "Sparse.Cut.realizes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.halves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.multiplicity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.shape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.privateKey": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.project": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.exceptions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.countLeaves": [
+      "propext"
+    ],
+    "Sparse.Cut.frozen": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.recordKeys": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.unchanged": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.replayOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.sample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.protectedCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.pinCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.width": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.protectedLift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.firstLoss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.losses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.start": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.equalAt": [
+      "propext"
+    ],
+    "Sparse.Cut.putHere": [
+      "propext"
+    ],
+    "Sparse.Cut.putAway": [
+      "propext"
+    ],
+    "Sparse.Cut.inlined": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.selfFree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.substitute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.billInline": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.gatesInline": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.soleUse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.overridePinned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.constantCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.fixed": [
+      "propext"
+    ],
+    "Sparse.Switch.preserves": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.many": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.alternatives": [
+      "propext"
+    ],
+    "Sparse.Switch.three": [
+      "propext"
+    ],
+    "Sparse.Switch.invisible": [
+      "Quot.sound"
+    ],
+    "Sparse.Switch.genuine": [
+      "propext"
+    ],
+    "Sparse.Switch.violation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.transport": [
+      "propext"
+    ],
+    "Sparse.Switch.pattern": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.greedy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.incidence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.sumBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.expectation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Switch.extract": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.leafOrder": [
+      "propext"
+    ],
+    "Sparse.Cut.order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.hitBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.hitCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.dropChecks": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.reorder": [
+      "propext"
+    ],
+    "Sparse.Cut.cleanKeys": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.sameTree": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.unchangedTrees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.untouched": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cut.pruned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.twice": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.coordinate": [
+      "propext"
+    ],
+    "Sparse.Name.rotate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.unary": [],
+    "Sparse.Name.maskFacts": [
+      "Quot.sound"
+    ],
+    "Sparse.Name.infeasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.pairBits": [],
+    "Sparse.Name.pairMass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.pairedError": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.commute": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.freshFlip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.symmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.fairUniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.sizeDraw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.sizeUniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.twoWays": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.resample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.localModel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.insert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.batchLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.dependency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.promote": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.varyLocal": [
+      "propext"
+    ],
+    "Sparse.Name.varyBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.resampleClose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.scaled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.summed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.exactLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.avgBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.localEdit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.allEdits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.boundedEdits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.compared": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.centerMean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.upperEdited": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.fromLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.relax": [],
+    "Sparse.Inner.impliesCheap": [],
+    "Sparse.Inner.dummy": [],
+    "Sparse.Inner.pad": [],
+    "Sparse.Inner.lengthCross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.member": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.rowMem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.maskMem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.exhaustive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.capacity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.legal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.allSources": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.exactCatalog": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.logSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.table": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.word": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.nonemptyGap": [],
+    "Sparse.Inner.cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.smallWords": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.gapLower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.gapForest": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.compile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.finish": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.chooseGate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.many": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.parityBuild": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.lookupBuild": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.sizeCodes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.includesCode": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.distinctCodes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.groupSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.hashSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.pushGroup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.linear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.nullHash": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.massRandom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.fairAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.independentOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.fairDiff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.oneHit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.atom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.collisionBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.undo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.inject": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.retainSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.retainND": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.omitCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.sizeList": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.frequency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.massSeeds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.collide": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.partialAvg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.varySame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.sameMarginal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.restricted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.twicePairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.pairsMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.term": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.pairBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.rowBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.unionBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.scaleMass": [
+      "propext"
+    ],
+    "Sparse.Inner.scaleFair": [
+      "propext"
+    ],
+    "Sparse.Inner.eventCap": [],
+    "Sparse.Inner.sameScale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.sampledPos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.conditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.localUniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.cheapSample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Inner.yesLaw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.sumPerm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.permute": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.addCharge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.gain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.grow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.rates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.combine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.account": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.oneCode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.configsSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.configsCover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.sumLaw": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.memberBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.number": [
+      "propext"
+    ],
+    "Sparse.Groups.fewCodes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.near": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.possibleLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Groups.packing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.leafWeight": [
+      "propext"
+    ],
+    "Sparse.Extract.used": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.belongs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.dstOrder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.firstAvoid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.cleanRules": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.ones": [
+      "propext"
+    ],
+    "Sparse.Extract.sizeGuess": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.boundSingle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.ruleSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.mistake": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.allErrors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.meanErrors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.allRoots": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.usesBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.unused": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.rootsND": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.looseBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.dotSum": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.rootCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.positive": [],
+    "Sparse.Extract.rootFee": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.allFees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.witnessCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.readsAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.witnessFees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Extract.aggregate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.cancel": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Sparse.Lower.combine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.gapTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.finiteLoss": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.ample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.errorBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.asymptotic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.indexing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Lower.leadingTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.splitBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.outsideBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.different": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.safe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.noReads": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.changeOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.chooseChanges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.keptND": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.changedBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Single.changesAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Witness.one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Witness.vary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Witness.stillFresh": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Witness.countScrub": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Witness.applied": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Witness.sumFlag": [
+      "propext"
+    ],
+    "Sparse.Witness.mistakes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.hitsBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.preserve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.size": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.orig": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.privateTargets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.present": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.prices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Copies.pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Savings.third": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Savings.rootFee": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Savings.allFees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Savings.witnessFees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Savings.aggregate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Strong.mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Strong.addCredit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Strong.improved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Strong.gapCredit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stability.finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stability.lossBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stability.stability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.sees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.flat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.narrow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.adjacent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.symm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.conflict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.reflexive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.degree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.patchSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.trigger": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.apartSwitch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.inside": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.matched": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.spread": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.trim": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.afterEdits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.criterion": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.localized": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.realize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.floorMass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.sampled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.validWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.global": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.plus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.transpose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.restrict": [
+      "propext"
+    ],
+    "Sparse.Neighborhood.countTrue": [
+      "propext"
+    ],
+    "Sparse.Neighborhood.oneCenter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.allCenters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.perSite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.monotone": [],
+    "Sparse.Neighborhood.budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.subSites": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.lengthBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.blindLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.blindSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.totalCap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.incident": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.independentBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.shorten": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.atBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.offset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Neighborhood.readBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.swap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.fairOn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.scaledOn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.formBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.pathBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.priceBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.payLocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.evaluated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.blindDepends": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.lengths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.properAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.netAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.countBlind": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.retained": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Specialize.blindAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.liftTree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.ready": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.flattenOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.flatten": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.prices": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.asFiber": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.smallSample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.lengthAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.visits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.validSample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Assembly.readTwiceTrees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Fold.resultFlip": [],
+    "Sparse.Fold.keysFlip": [],
+    "Sparse.Fold.resultLiteral": [
+      "propext"
+    ],
+    "Sparse.Fold.resultPair": [
+      "propext"
+    ],
+    "Sparse.Fold.keysPair": [
+      "propext"
+    ],
+    "Sparse.Fold.correct": [
+      "propext"
+    ],
+    "Sparse.Fold.stable": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Fold.remaining": [
+      "propext"
+    ],
+    "Sparse.Fold.pureEval": [],
+    "Sparse.Fold.pureKeys": [],
+    "Sparse.Fold.invertEval": [],
+    "Sparse.Fold.invertKeys": [],
+    "Sparse.Fold.combineEval": [
+      "propext"
+    ],
+    "Sparse.Fold.combineKeys": [
+      "propext"
+    ],
+    "Sparse.Fold.interpretAt": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Fold.survivors": [
+      "propext"
+    ],
+    "Sparse.Fold.fixed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Fold.localOut": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Fold.incidenceCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Fold.uniqueExternal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.extendEval": [],
+    "Sparse.Split.mergeEval": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Sparse.Split.sound": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Sparse.Split.plainWeight": [
+      "propext"
+    ],
+    "Sparse.Split.countExtend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.countMerge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.uses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.stableExtend": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Sparse.Split.mergeInfo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.statistics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.sizeBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.partition": [
+      "propext"
+    ],
+    "Sparse.Split.evalHead": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.enumerate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.trees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.size": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.indexed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.conservation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.member": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.narrow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.visits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.exactSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.pieceEstimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.expressions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.scope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.spanSize": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.leafSum": [
+      "propext"
+    ],
+    "Sparse.Split.editsCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.edited": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.freeCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.costSub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.thin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Split.residual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.flatter": [
+      "propext"
+    ],
+    "Sparse.Stage.omissions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.discardBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.failures": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.pass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.pinBound": [
+      "propext"
+    ],
+    "Sparse.Stage.inPins": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.satCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.errorBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.limited": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.peelEval": [
+      "propext"
+    ],
+    "Sparse.Stage.peelCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.tagCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.tagKeep": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.named": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.taggedLimited": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.counts": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.limitedWidth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.fewMisses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.splitOpen": [
+      "propext"
+    ],
+    "Sparse.Stage.partLeft": [
+      "propext"
+    ],
+    "Sparse.Stage.partRight": [
+      "propext"
+    ],
+    "Sparse.Stage.passes": [
+      "propext"
+    ],
+    "Sparse.Stage.route": [
+      "propext"
+    ],
+    "Sparse.Stage.emptyTags": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.markOne": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.deliver": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.routed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.pay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.targetSum": [
+      "propext"
+    ],
+    "Sparse.Stage.charged": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.certificatePerm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.alone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.classify": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.hiddenCount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.tagsSize": [
+      "propext"
+    ],
+    "Sparse.Stage.finalTests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.indexValid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.seed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.advance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.testSize": [
+      "propext"
+    ],
+    "Sparse.Stage.joinedBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.guardSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.localPacked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.sizeJoin": [
+      "propext"
+    ],
+    "Sparse.Stage.sizeSeparate": [
+      "propext"
+    ],
+    "Sparse.Stage.testsBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.reducedArea": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.localArea": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.packedArea": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.twice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.noGrowth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.sampleRun": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.fromChain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.paidUnknown": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.paidKnown": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.paidLarge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.paidWitness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.paidException": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.collect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.need": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.audit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.affordable": [
+      "propext"
+    ],
+    "Sparse.Stage.blockBill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.blockRefund": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.refund": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.spentTransfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.distinctSingles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.chooseSweep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.sweepShape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.sweepCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.raiseLimits": [],
+    "Sparse.Stage.certifySweep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.fromSweep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.prepare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.grossPay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.grossSplit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.stepRefund": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.allRefund": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.cumulative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.lengthDiff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.keep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.batchCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.impact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.editedCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.propagate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.freshSites": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.closeAfter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.halfCertain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.halfCouple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.conflictMass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Name.discarded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.fromGrowth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.combine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.conditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.fewAbsent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.poolInvariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.exceptions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.scale": [
+      "propext"
+    ],
+    "Sparse.Stage.swap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.diagonalList": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.diagonalWeight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.diagonalMarks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.diagonalConsumers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.diagonalGross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.loneMarks": [
+      "propext"
+    ],
+    "Sparse.Stage.totals": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.loadTotal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.incomeTotal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.perWire": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.matching": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.appendConsumers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.runAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.occurrence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.atomOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.atomZero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.filterMarks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.account": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.shownDetail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.smallRoot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.bigRoot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.external": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.indexedCharge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.gateSplit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.inputSplit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.gateAccount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.cutAccount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.sourceAccount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.rawAccount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.nameAccount": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.highName": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.artificialTotal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.sumMono": [],
+    "Sparse.Stage.smallSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.extraTotal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.priceRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.separateSums": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.ticketLimit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.pricedBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.stillFree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.inv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.freeSite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.restore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.pointEq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.rawCost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.incidence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.pullback": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.noName": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.counted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.outside": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.distinct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.eligible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.saved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.unseen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.policy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.layoutBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.overwrite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.updated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.wasOnce": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.selected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.initial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.stop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.poolBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.Layout.frame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.demandsBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.testStep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.testSteps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.volume": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.allowanceMono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.within": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.reduction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.discountLimit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.totalTickets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.bonusPaid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.pairOff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.grants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.paidKeep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.losses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Stage.requestKind": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.reps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.coverBy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.gateLoad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.askBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.boundaryCount": [
+      "propext"
+    ],
+    "Sparse.Select.original": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.screen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.allocate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.coverOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.relevant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.rawTarget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.destinations": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.newGate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.distinctArgs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.uniqueImage": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.picked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.recovered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.pendingSel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.filterSum": [
+      "propext"
+    ],
+    "Sparse.Select.goodBatch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.smallBatch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.joinedSite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.blockSub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.event": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.events": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.rare": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.coveredAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.candidate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.supplied": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.writeSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.writesSize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.keyed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.sponsor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.widthFormula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.volumeFormula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.sumOn": [
+      "propext"
+    ],
+    "Sparse.Select.totalWeight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.pendingLe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.reuse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.broken": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.localMask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.stableMask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.sizeMask": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.avoidRaw": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.affectsOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.affectsAll": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.plainShown": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.plainHidden": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.incomeWitness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.usedWitness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.direct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.atMostOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.actualArg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.filledLeaf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.oneError": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.rawErrors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.sampleErrors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Select.construct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Cascade.finite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Scale.Bound.add": [
+      "propext"
+    ],
+    "Sparse.Scale.Bound.left": [
+      "propext"
+    ],
+    "Sparse.Scale.Bound.right": [
+      "propext"
+    ],
+    "Sparse.Scale.Bound.capCost": [
+      "propext"
+    ],
+    "Sparse.Scale.Bound.errors": [
+      "propext"
+    ],
+    "Sparse.Scale.Bound.distortion": [
+      "propext"
+    ],
+    "Sparse.Scale.massCap": [
+      "propext"
+    ],
+    "Sparse.Scale.massMiss": [
+      "propext"
+    ],
+    "Sparse.Scale.volumeCost": [
+      "Classical.choice",
+      "propext"
+    ],
+    "Sparse.Scale.absorb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Scale.budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Scale.parameters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Scale.wide": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Scale.finish": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Scale.normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.exp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.relative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.packed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.eventualData": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.sharpen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.leading": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.stability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.large": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.allSizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.combineBounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.readArithmetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.jointBound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.nearReads": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.normalizeFamily": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Sparse.Surplus.family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "sources": {
+    "Support.lean": "a42c6bf510dde3e07a5feaeeb0e2dd17e18debc8b0ddc3ff2ef736a5cdd2507f",
+    "Threshold.lean": "5f667a981d36618ba4f539976a7e42b930d621cbc8af38944f9bfc5e64f6b49a",
+    "LiveResidual.lean": "096161bc16638fdf504d47c499714bbe8599577af95eeb090636b77309bc4110",
+    "Affine.lean": "2168f9eeae6281094bee1ecc8aa512f9ebc29d9cd7ba6fde36efcc33aa0577c1",
+    "Trace.lean": "0211a84d65179edb46366ca97dd4fe5e3188c1a78b1b9106b524584d4950581c",
+    "Average.lean": "fe92c1e88b03ad9402e633d688903c5d7fcb590f9c6bc917c8b85dc95eabeb72",
+    "Budget.lean": "2aaf4aed7dd7186eba9e62bc0264848873d7c3b18ad77e619a4293a6d3a640ad",
+    "Hole.lean": "b8bf42d5be269279ecbe3128747eab3f2a6e35a8da1c38b659695c7113bc07cd",
+    "Allowance.lean": "2a62df081842f781920911e8490e0c06c865913d79891ea95c4de05037bd8277",
+    "Forest.lean": "6c2562133d6f81847d7f1d584592463453fb70ac55529f661d5856686647f8cf",
+    "Prices.lean": "30a7ea2f94073e4fb32788f5e964edff04d6145452810a1b2d265c98217bc130",
+    "Elim.lean": "6c7f44822baa572475d9239bfbfe01850b572a1893308ce21cbe9d168cec4446",
+    "Sites.lean": "e9e28c2203a55293e8558456b454cabcd7a26731e0f9ed05eb043bbbccac106a",
+    "Sensitivity.lean": "e2580c18dd59d42d54a6d05d187b43a5edb50602da84303dbab384fc8036306a",
+    "LocalCost.lean": "3e8a029f57f95c6894d662b2e12de5c8b4b8690da2852acc892acef2e12141d9",
+    "ReadTwice.lean": "03d855b33abf464d4813a0a54e71d2a69fba12f4fa78922901d680cedf07726e",
+    "Mask.lean": "86a7645fa470b26cf02e5c6b154ea0a279594a0628846a6ad67a6fa7598e1e9e",
+    "Chain.lean": "58c4532002b7d6669debc544a66af526dffe18e73d7efd55668207961116a9a8",
+    "Pack.lean": "4be1da2fab26fbbaea8117a9f255bd2f36bc11104c5a5ab2a6a292348ec6a532",
+    "Slots.lean": "1aa9885795c3f5e6e20f031a795e9ff413992980380752dc1c79d93a3a89bc51",
+    "System.lean": "58e5d75ef626476ddd4620461d0bb491c96e7b2a8656ab12835c953666e6c502",
+    "Separate.lean": "e9e7cff92c83eb2a4dd98b7a92713c697e391ebd8bad73555ea3cc76f0a9604d",
+    "Inverse.lean": "88dee6b8e572472df265f9edb5b1ab618757071327aafe4ebf9dbfd9714b2d7d",
+    "First.lean": "e8e6adb41985cef412e665e16230559e33eb75bee9a3c44402893ee8867adfb1",
+    "Multiplicity.lean": "e2036b3c195de1e89a632ad8572b65453f87a843e65970499f7d3a9cb28c6aac",
+    "Pins.lean": "3c19a0f7fb4aaea5ad331858f7de7acdafa5afb8b2911c85c46f7ad00ff6a663",
+    "Fiber.lean": "e1fa9b9dc64a7792dd92fc47ead255d098ef5a1718d5f79e2653c373ed86095d",
+    "Substitute.lean": "6d806a6cf3dd86801feee99b59704089bc06ae52b9fe1ed1457dac4a08c618b6",
+    "Switch.lean": "38d00edc53820c5f4bb4dc9daed82374b599509b19fb7103996c22ac3218b0f8",
+    "Alternatives.lean": "8ea629c1a01f8113f6fa3f118d610e1b448f07f770911f19a4c7a28e2f5e95dd",
+    "Greedy.lean": "c97146f6bb0cb44f831301112ef850d5ea1f0e9fe3e5dc42814cb55b8d7f03dc",
+    "Prune.lean": "491b9454254883b002895b04a8200f1f767004d14274b94566dacce9a23acbb5",
+    "Proxy.lean": "1e5255344b58c87985e4fbdd1d78be5a73b193a96b48eaaa33580d29c6e6dfd0",
+    "Uniform.lean": "d371d14beda7ffde66dc5aa48eb01fad607581c829d3229b4151bbe358fc8303",
+    "Rounds.lean": "196c6b5c8dec7f446b344a78f63cadfde384fe24923d8fec01f2ba22f10da5bc",
+    "LocalLaw.lean": "0c6f4f71779f54fdc2dafb639ff978f5f05c0d98cf7c7bba4a1f23783375f586",
+    "Edits.lean": "cbc248e05a3914703c7a09eef3968bf49eeb82cfff25a0b9a0c9d65037cca0bc",
+    "Bridge.lean": "d2cfd28c9e1d734959053a7843ae65b9fae3b39099b1df810ca276119d483291",
+    "Bank.lean": "ce2cb569f4857acd04090b6212a3266cecca921bb94d175b19f3c2715b4a0d43",
+    "Gap.lean": "4e3ea058babe5ff7a8849ef6c29375988c491df11ec7f6368eb7ee9832d1eb7b",
+    "Build.lean": "20afcacad99c215f7849fa0617b8672a9d7ef11e2e8534a89c196dca93dd9e0e",
+    "Hash.lean": "557953645d240603beaf6eaef2e0ef52951ab7286ad271ed6fa53b02e6b96692",
+    "Collision.lean": "914f5c9491358bd18e76942457bd66034a46662f943b0ff70bd3b279ca1dd48c",
+    "Omit.lean": "08b5a477102090c8de31cfe7ee238e73c76fb80fcaa15564f1c2f5aaceac0a6d",
+    "Lookup.lean": "40843df5d5f35ca2f258dafc9da8275d3825cdf0b85f8117f2c82379b2adb84e",
+    "Union.lean": "3e7d21c7ceb31e52386e3b33b753078736ac6801a6c7e714c24809b200447ec7",
+    "Sampler.lean": "dd21e5e3345f763e6e7cc5798a7560950f34eb899ab8cc9b13b826f78f1ca3a5",
+    "Groups.lean": "f2c196ea9c4066757f1cedb22dabaa9c5d7a73955d8737553e6bad8d701301f5",
+    "Rules.lean": "8f2faa891bf311e66a5b9ce7a7928e044560c058cf6d041ca03e5ca15b7ea7ea",
+    "Packing.lean": "03f7b851b3f929755a6255e5db32cc512e6d19e6ced57081f749467adc1f7e5a",
+    "Extract.lean": "b191ca2e0c0205cd9ae755810888cdb3947b72b87b5e652dfe6165e98e68dad8",
+    "Errors.lean": "e2d124432b2fdf000482a40f56c5ea18a7e14430ddd8de6e1cfa6805e3e0419e",
+    "Loose.lean": "d20a14dfd0fae4ca91a55791f24217d43bbf988dc0c2b7fd7f9f32f50a9cfe58",
+    "Fees.lean": "8ad9f2f26315d5f5c8eec8cd5c5c774aa698e8aaffc17c7ab4790b8baea683b2",
+    "Two.lean": "e6c7013bc931d6cb6f1cef130153b40910a99f6df672efca6f206c51de392623",
+    "Limit.lean": "7778f9a3b22569fa52f0d93d421830046281a9b7c4c737e4273242bb81d1e6b6",
+    "Single.lean": "a89498fbb595411265178c52e3c616bfb34a4bd3650cc40d5cbab91135afa99f",
+    "Witness.lean": "77aaac2747acac21330d9afeb178cfac828d0cc165f036215a5d2a9d804c96e7",
+    "Copies.lean": "7068c286c4e2a15bf2b2588f2ce76b277dea7df643940e0e1f955239ba906284",
+    "Savings.lean": "6140845f0e963672acc77344ef0bccfb130101868dc033c4fc7178d1eddb5808",
+    "StrongTwo.lean": "41fd00a0708c789192f543c2c4e3373ef0105cb418c26ff5fd1b4889bc7bd055",
+    "Stability.lean": "35ff0462b7241f3b44fe647083d537828c5c51ee8943c2f9fb418dc7d59fa94e",
+    "Neighborhood.lean": "e59a580da9a05cc5764da6a9604a58abcdedd245eb91e3d4358d9c9b68cd36c0",
+    "PackingSwitch.lean": "f8b5c02cf68cd4db8ea546b6dc82e8d99397f31da97bb8517fae665a2bdc35c8",
+    "BadCenters.lean": "b5fd795f18fc5eed6186f8026f61654d3422bfce143806d3ec96844e5bf09bb7",
+    "BlindCount.lean": "6ee4ff584701195d81b834a3ae313684752f2a88426e262588422521768ba1fa",
+    "Exterior.lean": "8bfe458a838542897e9c43d893a9ec19bc60063ab642b85948431bd0995d284c",
+    "GlobalBlind.lean": "4a41a257c02415b1779d28b3a18ec6754f47938a10ca2f4fdae8f08462739270",
+    "Resampling.lean": "1ec337184623e48839ce721e2325388d17a43579fdb1b553eaadf77fe217b319",
+    "Specialize.lean": "3913a8c364f718041f88f21879ed73cd2c52e5d86170339626d1f39b2c39a135",
+    "Assembly.lean": "724bd01940630e34b5d41e9af1adae21dcd7935206dbb7b12a9294e394fff8dd",
+    "TreeBound.lean": "07bd6cd1ab8a3a75985b08654193479a288fba3c616fa731c6b156f78053aa90",
+    "Fold.lean": "d35a88c588e73e9ccf91d4374394875d9c2240fa8401bb604364a4bb7df95152",
+    "Segment.lean": "d85419da7a7637d87e1e432559fb5af558bd11d35cda28dcd6e998a9d8c06759",
+    "Incidences.lean": "3f3aacd132ab8bd0e0d008a26150a9a7a078bc389ca5cf41f40219a0b217fbb7",
+    "Recipe.lean": "e08aa7fae0820c56feae512152ec42199b6de9fa9d45a1d10bc60bfedc7c2364",
+    "Numbering.lean": "774948e7623e6ed9e35675d01e80e9f5ac352a8d8230c7f8ea055d778bbd6fbf",
+    "Registry.lean": "6dbec894d51ee187a8f3e94d9a80c8d9c6ee19c382279026fa2c0a0158beac3b",
+    "Expressions.lean": "968a214dbf50d02324a30b3178b958437f3997581e7fa01d920cd996dcaed922",
+    "NoHidden.lean": "d960bfd7514cdec6c2186aa98e3cbab1047155fa581be57079df90ae7da1b001",
+    "Residual.lean": "bbebaf9dd07a4fab901d00f082b8e8b8f323b6d39beb7ff04b502c78e3f0fe00",
+    "Stage.lean": "aec10edf95d56516b0efc72663bda194b2faf5a0a82852a64e67609e49746fc4",
+    "Projection.lean": "dc40f60a9410b8de5cf40d8b4077c8486b56c6409f4a29e1de023048eac9572f",
+    "Target.lean": "f26cc1ffbf9644e91b006b651fe2db76ebdcba6e47d2527f821ed7313ea5c0cd",
+    "Endpoint.lean": "bb7794c86539d20bb46880293cbb3b08cc940f7670dff6c748ff0bc98b8d7be3",
+    "Routing.lean": "1fd4d7a36d46addf8feb335d6b9ee88d743f7e2009a5be561f66545dd2272099",
+    "Tokens.lean": "9e8270872ce675ebed61286ed6437cd3c34c4463a16b8fa295fb29a868234fdc",
+    "Consumers.lean": "5534368f2d9b2412e262d820798246eddfc408a2f0995da1cfeeedaf9d921c7e",
+    "Classify.lean": "faa9b5f181c450583b5951d87aa28e3f344ead5b2b422eaec04d6b185e4cd556",
+    "FinalTests.lean": "840060e99287d3af451e51dec66171d2d2005cea2391f8691bbbcfe628bea43f",
+    "Entry.lean": "c93f8eba71c1dc48c5c6bbdf103dee3dc3259f9c87d8faa11f2600d5cf1fb215",
+    "FirstStage.lean": "c3e87db77a69093feed10fd3443909d17841bc06692d7e355bc63623fb8d578c",
+    "AreaBudget.lean": "75cf9c643cc3c75661ab803a538293965186ca290f1ab72b060c3262c9bead5b",
+    "Run.lean": "48677c09f975942d5f1a21503f538a8eb62e5fdfa45331acaba2ebed6b5050a3",
+    "FromChain.lean": "c402f15295e4204cb3097af78dfdf243f63ce088a56964967a2af61516e2b6f8",
+    "Cascade.lean": "967a96a192244e32096f928891de7d3c2feaf9f251e77c838efd27f1ed6287ec",
+    "Ledger.lean": "9dd138e987d9ce6de124744bf77881e7299699b693c49a7e66dadd242a3e4150",
+    "Refund.lean": "6a8b4228dba537d9eda2499e38b9372b9384877a56281130cce7e20ccf6cb662",
+    "Sweep.lean": "413d3193a9c12921372f87d145c3c4881113364d002e580433bca99775014a3a",
+    "SweepCost.lean": "4627d1f145ccbe4c2356bcf9b0bce184637f7dc52ea7f846c1dfd2d7869fc46c",
+    "SweepBound.lean": "090e2edcbc0f126a9e88ecd54f815f80a655db863b55a4e79d9c0761565ec99b",
+    "SweepRefund.lean": "aab06df757cf3d7a1304065d6411dd0f7720f9ace5f0bad0aa6ec04c9ff740b1",
+    "Promotion.lean": "441ce384a10cbcc8f15612a44122bb124aae8d9d1722af2298a69b9e0e4fb66d",
+    "PromotionCost.lean": "b17f11487c75a3673f349e7304b14aafbd421033f1253482b8ab371a3d2fd5de",
+    "Growth.lean": "382741216f0d18ae3253150e20bb14cc869c742d3c37dea1a6551a61d98b2eca",
+    "Conflicts.lean": "367f7de3f81dcf97ec540ec22a15c480292ce755f9fe1eb6e50fc0b60a2a7374",
+    "GrowthBound.lean": "e329c429e6af3a44c457576bf9c9c7ed0a343a71465a62116d7d2a3c84756ce2",
+    "Combine.lean": "b4b76c986fb993c897fe3ec731eac4ad6d9b963149f8929e57c1059ba0c0b29e",
+    "Conditional.lean": "ee0127483f449c161df278ac1f1a812da8eb10d4f6100fb8100209a665750cad",
+    "Absent.lean": "fc8a466ca08119d222501886dcae7f67f8c959f7d9caf07994c3eddd31cb7bb3",
+    "Weights.lean": "70c77b9a127569fdce8f77055da97f733065f9917bb0624f29cd1ccec16cdc8d",
+    "LocalMatch.lean": "6fb1d16427bc967a24d391c453c311b4a36c609f869ca6f2ed398a3ce1686160",
+    "Income.lean": "4b2c37f2cad74f7f72db2b0b1fd3bd4aa22b7a57a78f2add586664800a60ccb9",
+    "ByWire.lean": "5e86c446e8922d20c8e484d2979f172c3749868c278920a963bdcb56564bf8ec",
+    "Disposition.lean": "8ec14c76ca1c03fa9290e5ea9469eef485efa683cddc23bf6353ba2d6b4ff21f",
+    "Settlement.lean": "cb0d25d09e4aa39387d02f52cb56a7c31cb274416323ec59dafbea652794b360",
+    "Rows.lean": "3be1b2767328ead67330948135797d02a80fe1111ce0368256e5363a4883400b",
+    "InitialSplit.lean": "2c811bdcc4e4d0d34335f966278dc61331aa58b5c50a6f0ae3b86d699182bad8",
+    "Classified.lean": "69e28597907499cee198df5528701b267098aaa4090a5b0c6ad86429baa732ad",
+    "VisibleRows.lean": "0ce7edfa33302caf7af5fe6546547cbbd556d485d3559a0eb173d39cb8e58e6e",
+    "Overhead.lean": "1fda559e78df1178b8088c3ae3f7090a1e42a9db05af2513e9f61ae591ac818f",
+    "Pricing.lean": "cb888d2ec2977394f49c341f8eaeac8ba597cb34a6e45d544d15bbe1663b18e2",
+    "Tickets.lean": "e6ed9e05501b922306a4ea6b78fb8e54d16aa1c3cb7070993794f56f9c56c208",
+    "PricedBound.lean": "5083bef3ec0cb691b821684e8dca79e5bc46ba2822a6410b2658280cb7fd257d",
+    "Layout.lean": "6e81057f0ef3e200d9be6a73e7a070a6e1e4f60e5176169bc74c575b2ab18107",
+    "SiteCost.lean": "f1f108f78a36e7f04d7c25a466975c78e0309f8c555ca5273c7276ea377b179a",
+    "CountSite.lean": "78b34cbbeab54d9e0269242bb785613e1f7d5be34b93d172c0f1410c02a07067",
+    "NamePool.lean": "d6987f687a80b532b184022c32bde53b71ce06820b5813e396b1a8513156bfdc",
+    "LayoutBound.lean": "75a9c6200f0831a1cabab2e2c9608f808da2b17f70f378b81b22ff21115b597a",
+    "Extend.lean": "c4d90eabff1ebffb8fe0068b1860006cb636f95a49b15079d3e9b8dba4c3e258",
+    "Search.lean": "dd31f4d1dda86d56f7a4cfd892dc921693e6883911446e6370159bff7bac8ce0",
+    "Stopping.lean": "bf92ad2987fe4fba4a767e5917c6ac13ba2ee8baba46b77e8725c40b38a15d7b",
+    "TestVolume.lean": "da55097c7c5d6eaeb700e08067dd98b1417ca6cd521c033e79d2ca09ec69a3c3",
+    "UniformBudget.lean": "2de13a11d4d0525f57e13935e222cf8b85d4d9712acfca5eb6011a4781feb149",
+    "Reduction.lean": "7ceed5760b0730f32b1ae9f879ea2a66b6058b659e6d060c4b99fa99cbb2abfe",
+    "Tariff.lean": "b2cd874ddf51d7be2fd7ab807582b11da3a3d3c7f3302503dd7031503b4faaca",
+    "PairOff.lean": "a4597630dfaa27ec510576d89290152f296032489f2a888966a6e28d9676f426",
+    "Keep.lean": "e93d1f529b2764cd901bdb537af3e66d251612dbb39c0e35093f8b7dbd91302d",
+    "Representatives.lean": "4bbd5d3b707c6fa42f8188a4082aef99da5d9308a10cfad2f63d970dcc7574c0",
+    "Screen.lean": "ad560b6f364d6100cd0ab7a73771d0f677b99e08ee0863b740392582d94512cd",
+    "Allocation.lean": "94b5c7ca441077b29b43ce3298ad6ded09b988997cf0a0114259402fe6dff88a",
+    "Pending.lean": "cb673a09d6db7c4c435e715fad2a95ded2b3e19f7cc2379e79f7018f6a46af4d",
+    "Filling.lean": "d5ad27f4e5fde16a233aeaebdf0b85d5e67f6d1b63832f4c528f0dcccb37a6d5",
+    "Promote.lean": "075b2bffe63748ef0b2c1c0410655148982444f8021b3b452e13c9019595192f",
+    "BlockEvent.lean": "8b59c8ed5d5636f2b94f4459b81136b9c3fcb071b68099fa6892a0e75b211f40",
+    "Joint.lean": "6c3d4f1d6fd14378d5e22b20a6a5630c75d2e31dbcefec6ba2f19466e0f90773",
+    "SupplyFormula.lean": "9011b2fa3a70ebd7d917bae71bc3a6c3ef72e3db0f5d3eac6786d2b3bb96df60",
+    "Span.lean": "92835857742ed607edf32d4d9f4e2d1b87b0be9574a76c0a22b1b3b7c61437e5",
+    "Sponsor.lean": "00f04d71a9599b612bcd458019e149e0d271dbe1b2b4be865a7e3cad167e7132",
+    "Reuse.lean": "043f45723b78281f48cb4583d027cb1858c0fca7d8eb630bd75d01864d589780",
+    "Expansion.lean": "819f15c31bbeb6c15591f8bb704a37fe59508dfa714631d920b1efb4481ebd0f",
+    "Influence.lean": "f5358e6a1792250574127673128b2aa608315a8bc736cf99d3d746fa9ceee123",
+    "Reading.lean": "8b52f4cab782f12d09e8607639b841f186f50f2334598b9326fa8ad5409d3919",
+    "MaskError.lean": "57c34346de5c67fbae023d0a0b29c2ee92e5dfe3fae9b2342f57467f9f65b92f",
+    "Construction.lean": "cae2570cbbe702b6bf00e1808e5486d6ddc12479eb1a13824298a61cc63044de",
+    "Finite.lean": "6d4e4a2bc6cfa088856d585cd6783c73584aec22303b3de7c5f114f7b3c3f3c8",
+    "Scaling.lean": "0b6a7f9d8ae0d85e5350bd89f89aae6b20d40f3e6d14d8cd6e18999068ce0d37",
+    "Absorb.lean": "929574575a954b6955827b2dbe786cffef370516ea7ef26ac6a4efa0e70e0df1",
+    "Choices.lean": "479e8d77394932fb9bd38523ffe9eb616231dea0909d50011515d840d0836ca0",
+    "Scaled.lean": "f8be981d0af3140f5dd6f1d85524f55f71be48398bdb4e865dd294399e4d4175",
+    "Surplus.lean": "11606e6e8164aa276c4c2f9256100d417227a97943c07426fd850b5d25eb12c1",
+    "Main.lean": "0d83cca2b23b394d61dbf0e1dae000fc260dc082086a3663d47c6e34c2eb0341",
+    "Envelope.lean": "a9356d9b85d1ae1f0f8e4ee28d06f8bb1bc2c649d2796313a62510a0be39a09f",
+    "Structural.lean": "740874779fba9a82e453f605e80eb6c41ae788dd80f91d2a46111ce37372adab"
+  }
+}

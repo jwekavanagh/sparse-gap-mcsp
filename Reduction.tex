@@ -1,0 +1,106 @@
+\section{A surplus from a second forest}\label{sec:surplus}
+\begin{theorem}\label{strong}
+Consider a sequence of the existential verifiers above, with $N\to\infty$, accepting a nonempty projected set of log size $M=o(N)$. Suppose laws supported there tend to independent fair bits in total variation uniformly over every fixed number of distinct raw coordinates. Delete unused gates and simplify constants and inessential arguments, absorbing phases into adjacent masks. Let $Q$ be the sum over raw inputs of the excess of their simplified fanout above two. Then
+\[
+             83N+37Q\le 40G+o(N).
+\]
+In particular the lower bound is $(2+3/40-o(1))N$ even without a witness budget.
+\end{theorem}
+
+It suffices to prove the gate-only consequence along subsequences with $G=O(N)$. For the displayed refinement the same reduction follows from $Q\le G+1$ by slot counting, so $G\ge 28N$ is harmless for large $N$. The proof has two stages. First eliminate raw inputs read once, retaining tests on the other wires and predictions for the eliminated bits. Some shared wires can then be recovered from individual predictions. In the resulting tests, variables with at most two occurrences are controlled by a local sensitivity argument and an affine certificate.
+
+\subsection{Elimination of private leaves}\label{elim}
+Every essential binary gate is XOR or AND up to phases. In a formula with a prescribed output $t$, call selected leaves private if each is a separate variable occurring nowhere else among the current tests. A target may itself be an external bit. A test with a private target can equivalently compare by XOR to that target and require zero.
+
+We replace a demand by a list of tests and a separate formula for each private value. This syntactic replacement has three properties.
+\begin{enumerate}
+\item Any solution of the new tests extends by the formulas to a solution of the demand.
+\item Whenever the sampled private assignment is the unique solution with the external values fixed, the new tests hold and the formulas recover that assignment.
+\item Every external occurrence, including the target, is used exactly once across the tests and the formulas together. This counts leaves before any simplification.
+\end{enumerate}
+A subtree without private inputs keeps its demand. A single private leaf takes the demanded value. Negation flips the demand. At a gate with just one private-bearing child and ordinary side $b$, transmit $t\oplus b$ through XOR. At AND require $b=1$ and transmit $t$ unchanged. Indeed a zero side would leave all private inputs on the other side free. At a meeting of two private-bearing children an AND requires $t=1$ and demands one of both children. A zero child would free the opposite private inputs. At XOR demand zero on the left and $t$ on the right. This last choice is arbitrary since a unique assignment is impossible. Either one child alone has a second preimage or both children can flip together. These rules prove the assertions by induction, since a unique parent assignment implies uniqueness at the sampled child outputs.
+
+Use this deterministic rule even on impossible meetings. The resulting predictions there need not be correct, but any such tree must be among the exceptions below. Keeping the syntax fixed will allow us to count slots before choosing a sample.
+
+\paragraph{Sample exceptions.}
+We use the following bookkeeping throughout. For a successful word fix one successful witness. At each stage we have a bounded-size formula system and a sampled assignment. We may ignore a list of tests and pin variables to their sampled values. All solutions subject to these exceptions lift to successes with the fixed witness, preserving the assigned raw inputs and assigned actual wire values. Hence the number of distinct such assignments to retained raw and wire variables is at most $2^M$. Artificial cut variables are actual wire values too.
+
+At an elimination first remove the ignored tests from the lifting argument. Their descendants are ignored as well. Next set aside every remaining test with a pinned private variable. Each such variable meets at most one test. Fix the remaining arguments of the set-aside tests, including any variable targets, at the sample. These tests can be restored literally. In the other tests, with the nonprivate data at the sample, at most $M$ have two or more private solutions. Their choices multiply because the private occurrences are disjoint, and distinct choices give distinct retained data before elimination. Set aside these tests in the same way. A private variable in no test can be treated as a separate unconstrained demand. Each costs one unit of $M$ unless already pinned. In the reduced system ignore the tests descended from set-aside demands, freeze their external data, and restore their private inputs literally. Use the syntactic inverse everywhere else. The system for counting occurrences is fixed independently of the sample. Only the exceptional pins, restorations and ignored tests depend on it.
+
+For a fixed bound on sizes this process turns $o(N)$ exceptions into $o(N)$ exceptions. A pin on an external bit requires no propagation to other tests reading that bit. At every pass the number of binary gates in any resulting test is bounded by that of its parent. Indeed each phase change through XOR uses at most the binary gate it replaces. A new constant demand costs no binary gate. No rule duplicates a subtree. Hence a fixed number of passes preserves bounded width.
+
+For explicit bounds let $d$ dominate the input leaf count and each of the numbers of output tests and predictions per input test. One may take $d=4K+1$ for initial equations of binary area at most $2K$. A binary tree of area $h$ has $h+1$ leaves. Each eliminated leaf accounts for one prediction and each binary gate can introduce at most one extra test. With $P_0$ pins and $E_0$ omissions the next system has at most $P_0+(P_0+M)d$ pins and $(E_0+P_0+M)d$ omissions. The latter quantity also bounds wrong predictions made during the pass. After the raw elimination and $j$ auxiliary passes, $(M+2Md)(1+3d)^j$ bounds the pins, omissions and total auxiliary prediction errors separately. This follows by adding the bounds, including $M$ in the quantity propagated from one pass to the next.
+
+\subsection{The first forest and its residual tests}
+Write $X,D_2$ for the numbers of raw inputs used once and twice. Let $S$ be the sum of fanout minus one over shared gate outputs plus the number of witness reads and any explicit constant input slots. Unused raw inputs number at most $M$. Counting two input slots per gate and one terminal slot gives
+\begin{equation}\label{counts}
+ N\le X+D_2+Q+M,\qquad 2N+S+Q\le G+X+2M+1.
+\end{equation}
+Cut all shared gate outputs. Keep one computation tree per shared output and one terminal tree. At scale $K$ cut large trees into chunks of size $O(K)$, detaching a subtree in a bottom-up traversal when its remaining gate count reaches $K$. Detached subtrees charge disjoint sets of at least $K$ gates. There are $O(N/K)$ artificial roots, each with one outgoing use. Fix these values for reconstruction.
+
+Apply Section~\ref{elim} to the once-read raw leaves. All other raw leaves, witnesses and cut wires are external. For each shared gate of fanout $r$, let $u$ count its outgoing slots in tests, and call the other $r-u$ slots marked. Marked slots feed private predictions. Distinguish the target slot of each defining equation from all its consumer slots. Call the root an owner ($s=1$) if this slot reaches a prediction, and put $s=0$ otherwise. Its own prediction means this particular prediction.
+
+To see that the distinction is unambiguous, follow the target through negations and XORs in the demand. A single active AND branch transmits the demand unchanged, and a single active XOR branch adds a phase. Two active AND branches leave the demand as a test. Two active XOR branches transmit it to the right alone. Termination gives exactly one prediction or one test containing the distinguished occurrence, still exposed through negations and XORs. Different trees have separate outputs. For a nonowner the test can therefore be written $y=F$ by setting the distinguished slot to zero and complementing the resulting test. All inputs to $F$ precede the root. This convention also classifies trees with impossible meetings without assuming success there. Thus a source has at most $r-u+s$ prediction occurrences and
+\[
+                       w=u+1-s
+\]
+test occurrences counting its target. Witnesses have no defining equation or ownership.
+
+A gate of fanout at most eight remains eligible even if it owns a prediction and has no test occurrence. Such gates enter the exceptional count if they remain unnamed and absent. Omit predictions involving artificial roots, whether at a target or a consumer. Each cut has one slot of each kind, so at most two predictions are lost per cut. The terminal demand is a fixed output value. All retained predictions are correct up to $O_K(M)$ errors at every sample. In these predictions alone replace marked once-read witnesses by zero. In an unprotected tree any group of these changes that alters a prediction can be made while restoring all targets by the inverse. Each group belongs to just one prediction. Independent subsets give distinct projected raw words, costing at most $M$ further errors. Here witnesses may vary. For every subsequent lifting argument retain the original fixed witness and the original inverse expressions.
+
+\paragraph{Auxiliary eliminations.}
+At the start of each naming round return to the same first test system. Shared gates with $2\le r\le8$ are eligible for naming. Keep the names already selected. Those with $w\le2$ are ordinary variables, counted by $P$. Other names are visible variables, counted by $V$. Twice-read raw inputs are ordinary, and raw inputs of higher fanout are visible. Ordinary variables have at most two test occurrences. Neither ordinary nor visible variables are eliminated. Treat witness and artificial occurrences and still unnamed gate values as hidden. For accounting, treat each explicit constant source like a witness with fixed value. A repeated constant may be counted as unknown, and a single occurrence can use its actual value.
+
+Fix a positive integer $b$. At each pass eliminate simultaneously all remaining unnamed eligible gates occurring exactly once in the current tests. Treat the sole occurrence as private, whether it is a target or a consumer. Save its prediction. Choose a stage before one of the first $b$ passes with at most $G/b$ such singletons. It exists because the eliminated sets are disjoint. Stop there. Among still present labels, those with zero occurrences number at most $M$ plus the number of pins, by simultaneous free variation. Here and below this count concerns eligible gates that have not been eliminated, even when absent from the syntax. Call these and the remaining singletons exceptional. No eligibility decision or stopping rule uses the sample.
+
+Each pass partitions the slots of the preceding tests into eliminated private slots, slots spent on saved predictions, and slots in the next tests. For a target that is not itself eliminated, follow the distinguished occurrence as before. The tests now need not be circuit definitions. The same routing proof still applies. More explicitly, when the occurrence is in an XOR side branch it either stays in an unchanged test or enters the demand on the active branch. Until then all ancestors on its path are negations or XORs. No new test or prediction can contain two distinguished occurrences. If a private target is eliminated, no prediction from that test can contain a distinguished occurrence. These facts hold even on the exceptional samples.
+
+\paragraph{Available values.}
+An eliminated value is available if its saved prediction uses only ordinary and visible variables and constants. Use this criterion at the time of its elimination. Do not expand a dependence on another hidden value even if that value is eliminated later. A surviving hidden gate with a target in a test containing no other hidden slot is also available. Indeed the distinguished occurrence is exposed through XOR and negation, so setting it to zero and complementing the test gives the gate value. The test remains unchanged in the system used for the read-twice estimate. If a constant is counted as a hidden slot, it may conservatively prevent availability.
+
+All these formulas have bounded size and together make $O_{K,b}(M)$ errors at each sample. This follows by summing the prediction errors over the passes and charging erroneous final tests to omissions. Each final test recovers at most one value. Each eliminated value that is unavailable designates one hidden slot in its saved formula. These slots are distinct. For a private target the designated slot is a consumer. For a private consumer it can be either kind. In particular the source of a designated slot may itself be eliminated later. It pays for this slot at the earlier pass only.
+
+\subsection{Recovering names without conditioning on witnesses}
+Start with no names. Fill the arguments of unselected predictions using visible raw bits, twice-read bits, named values and available formulas. Other shared gate and repeated witness or constant occurrences remain unknown. Use only available values of eligible gates in this filling step. Count occurrences even when ignored by a mask. Artificial arguments were either omitted in the first forest or treated as hidden in auxiliary predictions.
+
+Whenever a prediction has a single unknown occurrence at an eligible gate, select one such prediction per possible gate. Its private target $x$ is fresh. If the filled formula is $f(z)$, name the gate by the proxy
+\[
+                         \widehat z=x\oplus f(0).
+\]
+Use the old round's definitions simultaneously and never redefine older proxies. A nonconstant unary mask is inverted exactly. A constant mask forbids one of the two values of $x$.
+
+\paragraph{Locality and error propagation.}
+Use one vector of $N$ bits. Initially it is the raw word. A name occupies the coordinate of its selected private target from then on. No unselected prediction reads a private raw input on its right hand side. Thus in each simultaneous batch the new coordinates are distinct, are untouched by preceding batches and are absent from every offset $f(0)$ in that batch. No name is overwritten. Keep two versions of the vector. The true version uses the selected gate values from the successful evaluation. The proxy version uses the displayed rule with the preceding proxy vector. Neither version restricts the witness.
+
+Take $W=2K+1$, $H=W^2$ and $d_0=4K+1$. The tests have at most $W$ slots and a saved prediction uses no more slots than its parent, by occurrence conservation. Removing the distinguished slot to compute an available final target also respects that bound. Each filled formula therefore reads at most $H$ coordinates, since only one layer is inserted. A name has at most nine original slots including its target. Its appearances in all auxiliary predictions and surviving tests together are bounded by its original test count. Each available formula is inserted at most nine times by the same slot bound. An edited name has at most eight original test slots because its selection requires a prediction slot. Thus there are at most nine direct uses and $8\cdot9$ uses via inserted formulas. Consequently a change at a previously named site affects at most $\beta=81$ filled predictions, counting both direct and indirect appearances. High-fanout raw inputs are never edited.
+
+For $j$ completed batches, any event on $h$ proxy sites pulls back to at most $h(H+1)^j$ raw sites. A batch preserves the uniform law on the whole vector by the involution that adds its offsets modulo two. Thus if raw event probabilities on the latter support differ from uniform by at most $\epsilon$, the proxy has the same guarantee on $h$ sites. For up to $k$ batches take $h=W(2W+1)\ge 2H+2$ and choose the common tolerance at radius $h(H+1)^k$. It tends to zero with all three cutoffs fixed.
+
+At the true vector, with actual values for unknown arguments, a pointwise upper bound on mistakes among the filled predictions is
+\[
+ C=(M+2Md_0)(1+3d_0)^b,\qquad R=M+MW+18C.
+\]
+Here $M+MW$ covers original prediction errors and the resetting of once-read witnesses. At most $C$ auxiliary predictions are wrong and at most $C$ final tests are ignored. Each can spoil at most nine insertions. Predictions omitted on account of cuts never enter this estimate.
+
+Let $E_j$ be the expected number of sites where the two vectors differ after $j$ batches. Replacing true arguments by proxies gives at most $R+\beta E_j$ expected mistakes. For a selected unary mask, the event that neither setting produces the target is local. Under uniform bits its probability is half that of a constant mask, by freshness. On the proxy law its probability is bounded by the corresponding mistake probability, even with a witness chosen after seeing the raw word. Transferring both events costs at most $3\epsilon$ in the resulting upper bound on constant masks. A wrong new name requires a mistake or a constant mask. Summing gives
+\[
+ E_0=0,\qquad E_{j+1}\le(1+3\beta)E_j+3R+3N\epsilon.
+\]
+In particular $E_j=o(N)$ uniformly for $j\le k$.
+
+There is a useful variant of the stopping argument. Allow any batch of distinct fresh private sites and distinct previously unnamed shared gates of fanout at most eight, each gate having at least one slot in an original prediction. Require masks avoiding all the fresh sites in this batch, with the same support, incidence and error bounds as above. The site and gate need not come from the same prediction. This freedom does not change the proxy estimate. At each stage set aside the original predictions whose private sites have been taken. All their targets are distinct. Each selected gate has at most eight test occurrences, since one of its at most nine slots is in an original prediction. A selected gate with more than two test occurrences therefore has fanout at least three. These are the only incidence facts needed about prior selections. Continue while a batch larger than $N/k$ exists. This takes fewer than $k$ steps. At the resulting stage the simultaneous choices from single-unknown predictions described above constitute one admissible batch, so their number is at most $N/k$. This is the formulation used for the finite reduction.
+
+Fix a stage with at most $N/k$ promotable roots. At this stage zero-unknown predictions have negligible count by comparison with a fresh fair target. Single-unknown predictions at eligible roots cost $O(N/k)$ exceptions. At each other source pair the single-unknown predictions disjointly. Two fresh targets have four possible pairs and a shared bit realizes at most two. The infeasibility comparison gives only $o(N)$ such pairs, even for unbounded fanout, since that bit itself is never approximated. Allow one remaining singleton per such source.
+
+Explicitly, let $F$ count the zero-unknown predictions plus the disjoint pairs. Each conflict event uses at most $2H+2$ sites and has uniform probability at least $1/2$. On the proxy law the sum of its probabilities is at least $F(1/2-\epsilon)$ and at most $R+\beta E_j$, since every conflict forces a mistake in a distinct group. Thus $F\le4(R+\beta E_j)$ eventually. There are at most $2F$ excluded predictions of these two kinds. Each promotable eligible gate accounts for at most nine other exclusions. This argument never conditions the distribution on the value of a shared unknown.
+
+Let $Y$ count the remaining predictions after these exclusions. Thus
+\begin{equation}\label{names}
+ X\le P+V+Y+O(N/K+N/k+1)+o(N).
+\end{equation}
+At this point freeze the prediction accounting. All lifting arguments use true values, never proxies.
+
+\paragraph{The final tests.}
+Fix the chosen naming round and its stopping stage. Restore private solutions in reverse order, with the witness fixed. The pin and exception argument at every step gives a catalog of size at most $2^M$ covering the retained variables. The ordinary vector has $v=D_2+P$ bits, including any no longer read. Leave higher-weight names and high raw values visible. Fix the other hidden variables at the sample. In each test with a distinguished hidden target, remove that occurrence by setting it to zero. Preserving the resulting output suffices to preserve the original test at this fixed target. Call these formulas tagged.
+
+Let $L'$ count remaining hidden consumer occurrences, $T'$ the number of tags, and $Z$ the number of tagged formulas with no hidden consumer. Thus a hidden target counted by $Z$ has an available value whenever its gate is eligible. This observation connects the next estimate to the gate count.

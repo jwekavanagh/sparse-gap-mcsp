@@ -1,0 +1,17 @@
+Nondeterministic Circuit Lower Bounds for Sparse Gap-MCSP
+Copyright 2026 James W. E. Kavanagh
+
+The Lean development, verification scripts, build configuration, verification
+data and supporting documentation are licensed under the Apache License,
+Version 2.0. See LICENSE.
+
+The manuscript Sparse.pdf and its sources Sparse.tex, Reduction.tex,
+ReadTwice.tex and Appendix.tex are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The Windows job guard and axiom parser in replay.py adapt Gap-MCSP
+Query Complexity by James W. E. Kavanagh. This version adds Linux
+support, source verification and cross-platform audit comparison.
+LiveResidual.lean adapts earlier work by the same author and corrects
+the locking rule on passing products.

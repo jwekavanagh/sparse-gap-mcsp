@@ -1,0 +1,76 @@
+\section{A shorter counting proof and the witness tradeoff}\label{short}
+This argument needs the first elimination in Section~\ref{elim}, but no recovery of shared values or analysis of variables read twice. It serves two purposes. It gives a short route to the leading coefficient two and it keeps track of witness occurrences that the stronger gate-only calculation can discard.
+
+\begin{theorem}\label{shortboth}
+Under the hypotheses of Theorem~\ref{main}, for each fixed integer $D>0$ every sufficiently large instance requires $(2D-1)N\le DG$. For every fixed positive integer $T$, eventually every normalized verifier satisfies
+\[
+ T(2N+Q+B)\le (T+1)G+2N .
+\]
+\end{theorem}
+Here $Q,B$ are exactly the quantities in Corollary~\ref{joint}. We prove both inequalities without using Theorem~\ref{main}.
+
+\subsection{The first forest at finite precision}
+Fix positive integers $K,J$. Use the catalog and hash construction above. We need a law supported on $A$ with event error at most $1/4$ on any $J(2K+1)$ raw sites, and $1\le |A|\le 2^M$.
+
+In circuit order inline a one-use definition whenever its expanded area is below $K$. Otherwise keep the definition as a named root. Each expanded formula has fewer than $2K$ binary gates, since it combines at most two pending formulas of area below $K$ and at most one binary operation. If $C$ retained roots have one use, $CK\le G$. Each root contributes a demand that its value equal its formula. There is also a final demand that the output be true. Including its target, a demand uses at most $2K+1$ variable occurrences. At a fixed raw input and witness the demand equations determine all root values.
+
+Write $R_2$ for the number of distinct witness bits read at least twice. Use $S$ from~\eqref{counts} with the nonnegative constant-slot charge dropped. Thus
+\begin{equation}\label{slots}
+  2N+S+Q\le G+X+2M+1 .
+\end{equation}
+Apply the private-leaf recursion of Section~\ref{elim} to the $X$ once-read raw bits. In this appendix a parameter is a named root or a witness source. Constant sources keep their actual values. Each prediction has a distinct private target, and the remaining arguments of all predictions and tests are external. Every external occurrence occurs exactly once across these outputs. At a successful sample at most $M$ demands have multiple private solutions, since their disjoint alternatives multiply at a fixed witness. Set these demands aside and pin their external values, including targets. There are at most $E=M(2K+1)$ pins and at most $E$ wrong predictions. Keep all predictions in the count.
+
+Call a root absent if it has no occurrence in any reduced test before setting checks aside. There are at most $M+E$ absent roots. Vary the unpinned absent roots arbitrarily at the sample, keeping the witness and other external data fixed. The remaining tests still pass. Use the inverse there and restore the sampled private solutions literally on set-aside demands. Different root vectors imply different raw words, since the witness is fixed. This gives at most $M$ unpinned absent roots.
+
+\subsection{Counting parameters}
+The $X$ predictions have distinct targets. Their formulas use no private inputs. Each prediction, including its target, mentions at most $2K+1$ raw positions by occurrence conservation. Treat every cut value and witness source as a parameter. We first bound the number of predictions they can support, even allowing all parameters to depend on the entire input.
+
+Charge a parameter occurring $k$ times in predictions zero if $k=0$ and $\max(1,k-1)$ otherwise. Let $F$ be the total charge. A shared root of fanout $r$ has $r+1$ occurrences including its target. Unless absent, it costs at most $r-1$. Even an absent shared root costs at most $r$. A one-use root costs at most one. A witness read $r$ times costs at most $r$, saving at least one for $r\ge2$. Consequently
+\begin{equation}\label{fee}
+                        F+R_2\le S+C+M+E .
+\end{equation}
+
+Start a group with any ungrouped prediction. Adjoin predictions sharing a parameter with the group until none remains, then repeat. Different groups use disjoint parameters. Within a group of $j$ predictions the sum of $(k-1)_+$ over its parameter occurrences is at least $j-1$, since each addition increases the sum. Its charge is at least this sum and at least the number of distinct parameters. A deficient group, with charge below $j$, therefore falls short by exactly one.
+
+There are at most $N/(J+1)$ groups larger than $J$. For a smaller deficient group fix its nonprivate raw arguments. Fewer than $j$ parameter bits produce at most $2^{j-1}$ target patterns. At least half the patterns under independent fair raw bits are infeasible, meaning no choice of parameters realizes them. This event concerns only the group's raw positions. Its probability under our law is at least $1/4$. Every infeasible group contributes a mistake, regardless of the successful witness. Summing expectations with the pointwise bound of $E$ mistakes yields
+\[
+                         X\le F+N/(J+1)+4E.
+\]
+Combine this with \eqref{slots} and \eqref{fee} to obtain
+\begin{equation}\label{finite}
+                 2N+Q+R_2\le G+C+3M+1+5E+N/(J+1).
+\end{equation}
+
+\begin{proof}[First assertion of Theorem~\ref{shortboth}]
+Fix $T=4D$ and take $K=J=T$, $d=J(2K+1)$ and $b=12\binom d2$. These are constants. Eventually $H\le L$, $q/n=o(1)$ and the collision bound in the proof of Theorem~\ref{sharp} gives the required error at most $1/4$. With minimal $h$, the catalog count gives $M=o(N)$. Thus $T(3M+1+5E)\le N$ eventually. When $G<2N$, the cut bound gives $CT\le G<2N$. Multiplying~\eqref{finite} by $T$ and dropping nonnegative terms yields $2NT\le GT+4N$. This also holds when $G\ge2N$. Substitute $T=4D$.
+\end{proof}
+
+\subsection{Counting witness reads}
+
+\begin{proof}[Second assertion of Theorem~\ref{shortboth}]
+Use the same forest. Inlining an expression with exactly one use preserves every source multiplicity and the binary area. Thus $Q$ and $B$ can be computed before or after inlining.
+
+\paragraph{Single-use witness bits.}
+In the predictions alone replace each once-read witness bit by zero. We claim that at any successful sample at most $M+E$ predictions now disagree with their targets. The set-aside demands account for at most $E$. On all remaining demands the unmodified predictions were correct. Suppose $a$ of those predictions change. For each subset of the $a$ predictions, set to zero just the once-read witness arguments of the chosen predictions. These arguments occur nowhere else, by occurrence conservation. In particular no test changes and no set-aside demand is affected. Fix the roots, recover the private bits by the new predictions and keep the sampled private values on set-aside demands. This realizes all $2^a$ patterns of flips at distinct private targets in accepted words. Hence $a\le M$. The replacement is used for counting predictions only. It need not preserve acceptance at a fixed raw input.
+
+\paragraph{Repeated parameters.}
+For each remaining parameter, arbitrarily partition the predictions using it into pairs and at most one singleton. Give each part a separate copy, using that copy for every occurrence within each member prediction. Giving all copies the original value preserves every sampled prediction. Allowing copies to vary independently in the infeasibility test can only enlarge the set of realizable patterns. Count incidences once per prediction per copy. Each copy has charge one under the grouping argument, since it occurs in one or two predictions. Thus a parameter with $k$ prediction occurrences costs at most $\lceil k/2\rceil$. Write $F'$ for this upper bound summed over parameters after replacement.
+
+A witness read $w_j\ge2$ times saves at least $\lfloor w_j/2\rfloor$, while a single read saves one. For named roots put
+\[
+      H_*=\sum_{\text{roots of fanout }r}(r-1-\lceil r/2\rceil)_+ .
+\]
+A shared root has at most $r$ prediction occurrences unless absent. An absent root has at most $r+1$, increasing its charge by at most one. A one-use root is covered by $C$. Therefore
+\[
+ F'+B+H_*\le S+C+M+E,\qquad
+ X\le F'+N/(J+1)+4(M+E).
+\]
+By \eqref{slots},
+\begin{equation}\label{credit}
+ 2N+Q+B+H_*\le G+C+7M+1+5E+N/(J+1).
+\end{equation}
+Fix $K=J=T$ and choose the law as in the first assertion. Eventually $T(7M+1+5E)\le N$. Multiply \eqref{credit} by $T$, use $TC\le G$ and discard $H_*$. This proves the claim.
+\end{proof}
+
+\paragraph{Formal correspondence.}
+In Lean, \texttt{leadingTwo} in \texttt{Limit.lean} proves the first assertion, and \texttt{stability} in \texttt{Stability.lean} proves the second. The declarations \texttt{gapTwo} and \texttt{gapCredit} supply the finite bounds~\eqref{finite} and~\eqref{credit} for a packed representation obtained from a circuit. For an already normalized chain, the proof of stability packs that chain while preserving its source counts. The bound $R_{\rm wit}\le3B$ is \texttt{third} in \texttt{Savings.lean}.

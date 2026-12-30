@@ -1,0 +1,1150 @@
+{
+  "Support": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.47,
+    "minimum_available_gib": 7.742
+  },
+  "Threshold": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.472,
+    "minimum_available_gib": 7.71
+  },
+  "LiveResidual": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.46,
+    "peak_job_commit_gib": 0.475,
+    "minimum_available_gib": 7.69
+  },
+  "Affine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.469,
+    "minimum_available_gib": 7.708
+  },
+  "Trace": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.472,
+    "minimum_available_gib": 7.664
+  },
+  "Average": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.23,
+    "peak_job_commit_gib": 0.479,
+    "minimum_available_gib": 7.297
+  },
+  "Budget": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.473,
+    "minimum_available_gib": 7.255
+  },
+  "Hole": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.82,
+    "peak_job_commit_gib": 0.474,
+    "minimum_available_gib": 7.349
+  },
+  "Allowance": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.42,
+    "peak_job_commit_gib": 0.481,
+    "minimum_available_gib": 7.312
+  },
+  "Forest": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.02,
+    "peak_job_commit_gib": 0.478,
+    "minimum_available_gib": 7.6
+  },
+  "Prices": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.86,
+    "peak_job_commit_gib": 0.477,
+    "minimum_available_gib": 7.568
+  },
+  "Elim": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.43,
+    "peak_job_commit_gib": 0.481,
+    "minimum_available_gib": 7.586
+  },
+  "Sites": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.469,
+    "minimum_available_gib": 7.554
+  },
+  "Sensitivity": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.468,
+    "minimum_available_gib": 7.623
+  },
+  "LocalCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.62,
+    "peak_job_commit_gib": 0.476,
+    "minimum_available_gib": 7.641
+  },
+  "ReadTwice": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.82,
+    "peak_job_commit_gib": 0.484,
+    "minimum_available_gib": 7.625
+  },
+  "Mask": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.477,
+    "minimum_available_gib": 7.626
+  },
+  "Chain": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.03,
+    "peak_job_commit_gib": 0.476,
+    "minimum_available_gib": 7.609
+  },
+  "Pack": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.473,
+    "minimum_available_gib": 7.608
+  },
+  "Slots": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 4.05,
+    "peak_job_commit_gib": 0.483,
+    "minimum_available_gib": 7.581
+  },
+  "System": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.66,
+    "peak_job_commit_gib": 0.472,
+    "minimum_available_gib": 7.539
+  },
+  "Separate": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.82,
+    "peak_job_commit_gib": 0.475,
+    "minimum_available_gib": 7.62
+  },
+  "Inverse": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.472,
+    "minimum_available_gib": 7.625
+  },
+  "First": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.63,
+    "peak_job_commit_gib": 0.471,
+    "minimum_available_gib": 7.555
+  },
+  "Multiplicity": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.477,
+    "minimum_available_gib": 7.605
+  },
+  "Pins": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.478,
+    "minimum_available_gib": 7.568
+  },
+  "Fiber": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.23,
+    "peak_job_commit_gib": 0.465,
+    "minimum_available_gib": 7.522
+  },
+  "Substitute": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.66,
+    "peak_job_commit_gib": 0.474,
+    "minimum_available_gib": 7.492
+  },
+  "Switch": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.23,
+    "peak_job_commit_gib": 0.466,
+    "minimum_available_gib": 7.494
+  },
+  "Alternatives": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.22,
+    "peak_job_commit_gib": 0.467,
+    "minimum_available_gib": 7.492
+  },
+  "Greedy": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.45,
+    "peak_job_commit_gib": 0.472,
+    "minimum_available_gib": 7.474
+  },
+  "Prune": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.42,
+    "peak_job_commit_gib": 0.478,
+    "minimum_available_gib": 7.479
+  },
+  "Proxy": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.73,
+    "peak_job_commit_gib": 0.476,
+    "minimum_available_gib": 7.503
+  },
+  "Uniform": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.02,
+    "peak_job_commit_gib": 0.464,
+    "minimum_available_gib": 7.51
+  },
+  "Rounds": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.62,
+    "peak_job_commit_gib": 0.472,
+    "minimum_available_gib": 7.516
+  },
+  "LocalLaw": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.42,
+    "peak_job_commit_gib": 0.485,
+    "minimum_available_gib": 7.503
+  },
+  "Edits": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.481,
+    "minimum_available_gib": 7.47
+  },
+  "Bridge": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.42,
+    "peak_job_commit_gib": 0.473,
+    "minimum_available_gib": 7.451
+  },
+  "Bank": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.42,
+    "peak_job_commit_gib": 0.471,
+    "minimum_available_gib": 7.504
+  },
+  "Gap": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.03,
+    "peak_job_commit_gib": 0.466,
+    "minimum_available_gib": 7.541
+  },
+  "Build": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.22,
+    "peak_job_commit_gib": 0.471,
+    "minimum_available_gib": 7.533
+  },
+  "Hash": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.66,
+    "peak_job_commit_gib": 0.47,
+    "minimum_available_gib": 7.538
+  },
+  "Collision": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.477,
+    "minimum_available_gib": 7.515
+  },
+  "Omit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.82,
+    "peak_job_commit_gib": 0.481,
+    "minimum_available_gib": 7.51
+  },
+  "Lookup": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.476,
+    "minimum_available_gib": 7.492
+  },
+  "Union": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.48,
+    "minimum_available_gib": 7.587
+  },
+  "Sampler": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.03,
+    "peak_job_commit_gib": 0.491,
+    "minimum_available_gib": 7.549
+  },
+  "Groups": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.45,
+    "peak_job_commit_gib": 0.474,
+    "minimum_available_gib": 7.566
+  },
+  "Rules": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.481,
+    "minimum_available_gib": 7.551
+  },
+  "Packing": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.473,
+    "minimum_available_gib": 7.488
+  },
+  "Extract": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.44,
+    "peak_job_commit_gib": 0.488,
+    "minimum_available_gib": 7.532
+  },
+  "Errors": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.477,
+    "minimum_available_gib": 7.572
+  },
+  "Loose": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.484,
+    "minimum_available_gib": 7.516
+  },
+  "Fees": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.45,
+    "peak_job_commit_gib": 0.495,
+    "minimum_available_gib": 7.525
+  },
+  "Two": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.86,
+    "peak_job_commit_gib": 0.487,
+    "minimum_available_gib": 7.686
+  },
+  "Limit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.44,
+    "peak_job_commit_gib": 0.493,
+    "minimum_available_gib": 7.687
+  },
+  "Single": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.14,
+    "peak_job_commit_gib": 0.49,
+    "minimum_available_gib": 7.696
+  },
+  "Witness": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.66,
+    "peak_job_commit_gib": 0.481,
+    "minimum_available_gib": 7.815
+  },
+  "Copies": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.64,
+    "peak_job_commit_gib": 0.498,
+    "minimum_available_gib": 7.795
+  },
+  "Savings": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.55,
+    "peak_job_commit_gib": 0.494,
+    "minimum_available_gib": 7.817
+  },
+  "StrongTwo": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.503,
+    "minimum_available_gib": 7.806
+  },
+  "Stability": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.499,
+    "minimum_available_gib": 7.769
+  },
+  "Neighborhood": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.82,
+    "peak_job_commit_gib": 0.475,
+    "minimum_available_gib": 7.705
+  },
+  "PackingSwitch": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.479,
+    "minimum_available_gib": 7.728
+  },
+  "BadCenters": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.23,
+    "peak_job_commit_gib": 0.473,
+    "minimum_available_gib": 7.651
+  },
+  "BlindCount": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.82,
+    "peak_job_commit_gib": 0.482,
+    "minimum_available_gib": 7.604
+  },
+  "Exterior": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.476,
+    "minimum_available_gib": 7.612
+  },
+  "GlobalBlind": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.15,
+    "peak_job_commit_gib": 0.486,
+    "minimum_available_gib": 7.525
+  },
+  "Resampling": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.473,
+    "minimum_available_gib": 7.611
+  },
+  "Specialize": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.03,
+    "peak_job_commit_gib": 0.493,
+    "minimum_available_gib": 7.603
+  },
+  "Assembly": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.49,
+    "minimum_available_gib": 7.615
+  },
+  "TreeBound": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.22,
+    "peak_job_commit_gib": 0.495,
+    "minimum_available_gib": 7.62
+  },
+  "Fold": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.15,
+    "peak_job_commit_gib": 0.489,
+    "minimum_available_gib": 7.608
+  },
+  "Segment": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.85,
+    "peak_job_commit_gib": 0.493,
+    "minimum_available_gib": 7.601
+  },
+  "Incidences": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.492,
+    "minimum_available_gib": 7.586
+  },
+  "Recipe": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.83,
+    "peak_job_commit_gib": 0.504,
+    "minimum_available_gib": 7.583
+  },
+  "Numbering": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.499,
+    "minimum_available_gib": 7.616
+  },
+  "Registry": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.45,
+    "peak_job_commit_gib": 0.483,
+    "minimum_available_gib": 7.624
+  },
+  "Expressions": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.497,
+    "minimum_available_gib": 7.628
+  },
+  "NoHidden": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.492,
+    "minimum_available_gib": 7.604
+  },
+  "Residual": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.77,
+    "peak_job_commit_gib": 0.506,
+    "minimum_available_gib": 7.568
+  },
+  "Stage": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.75,
+    "peak_job_commit_gib": 0.5,
+    "minimum_available_gib": 7.573
+  },
+  "Projection": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.493,
+    "minimum_available_gib": 7.597
+  },
+  "Target": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.49,
+    "minimum_available_gib": 7.618
+  },
+  "Endpoint": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.85,
+    "peak_job_commit_gib": 0.504,
+    "minimum_available_gib": 7.619
+  },
+  "Routing": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.04,
+    "peak_job_commit_gib": 0.482,
+    "minimum_available_gib": 7.637
+  },
+  "Tokens": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.74,
+    "peak_job_commit_gib": 0.495,
+    "minimum_available_gib": 7.719
+  },
+  "Consumers": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.24,
+    "peak_job_commit_gib": 0.496,
+    "minimum_available_gib": 7.723
+  },
+  "Classify": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.24,
+    "peak_job_commit_gib": 0.489,
+    "minimum_available_gib": 7.733
+  },
+  "FinalTests": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.23,
+    "peak_job_commit_gib": 0.499,
+    "minimum_available_gib": 7.725
+  },
+  "Entry": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.22,
+    "peak_job_commit_gib": 0.494,
+    "minimum_available_gib": 7.725
+  },
+  "FirstStage": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.494,
+    "minimum_available_gib": 7.708
+  },
+  "AreaBudget": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.06,
+    "peak_job_commit_gib": 0.499,
+    "minimum_available_gib": 7.696
+  },
+  "Run": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.496,
+    "minimum_available_gib": 7.709
+  },
+  "FromChain": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.24,
+    "peak_job_commit_gib": 0.491,
+    "minimum_available_gib": 7.709
+  },
+  "Cascade": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.35,
+    "peak_job_commit_gib": 0.489,
+    "minimum_available_gib": 7.707
+  },
+  "Ledger": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.85,
+    "peak_job_commit_gib": 0.483,
+    "minimum_available_gib": 7.735
+  },
+  "Refund": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.07,
+    "peak_job_commit_gib": 0.503,
+    "minimum_available_gib": 7.734
+  },
+  "Sweep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.55,
+    "peak_job_commit_gib": 0.497,
+    "minimum_available_gib": 7.745
+  },
+  "SweepCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.499,
+    "minimum_available_gib": 7.717
+  },
+  "SweepBound": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.498,
+    "minimum_available_gib": 7.721
+  },
+  "SweepRefund": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.509,
+    "minimum_available_gib": 7.757
+  },
+  "Promotion": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.55,
+    "peak_job_commit_gib": 0.474,
+    "minimum_available_gib": 7.792
+  },
+  "PromotionCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.473,
+    "minimum_available_gib": 7.791
+  },
+  "Growth": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.04,
+    "peak_job_commit_gib": 0.472,
+    "minimum_available_gib": 7.76
+  },
+  "Conflicts": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.475,
+    "minimum_available_gib": 7.782
+  },
+  "GrowthBound": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.486,
+    "minimum_available_gib": 7.765
+  },
+  "Combine": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.736
+  },
+  "Conditional": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.23,
+    "peak_job_commit_gib": 0.487,
+    "minimum_available_gib": 7.775
+  },
+  "Absent": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.45,
+    "peak_job_commit_gib": 0.494,
+    "minimum_available_gib": 7.759
+  },
+  "Weights": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.496,
+    "minimum_available_gib": 7.761
+  },
+  "LocalMatch": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.42,
+    "peak_job_commit_gib": 0.496,
+    "minimum_available_gib": 7.758
+  },
+  "Income": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.02,
+    "peak_job_commit_gib": 0.497,
+    "minimum_available_gib": 7.747
+  },
+  "ByWire": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.492,
+    "minimum_available_gib": 7.757
+  },
+  "Disposition": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.748
+  },
+  "Settlement": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.508,
+    "minimum_available_gib": 7.766
+  },
+  "Rows": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.05,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.761
+  },
+  "InitialSplit": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 1.82,
+    "peak_job_commit_gib": 0.5,
+    "minimum_available_gib": 7.765
+  },
+  "Classified": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.518,
+    "minimum_available_gib": 7.724
+  },
+  "VisibleRows": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.725
+  },
+  "Overhead": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.498,
+    "minimum_available_gib": 7.72
+  },
+  "Pricing": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.28,
+    "peak_job_commit_gib": 0.521,
+    "minimum_available_gib": 7.72
+  },
+  "Tickets": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.495,
+    "minimum_available_gib": 7.73
+  },
+  "PricedBound": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.497,
+    "minimum_available_gib": 7.735
+  },
+  "Layout": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.506,
+    "minimum_available_gib": 7.745
+  },
+  "SiteCost": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.502,
+    "minimum_available_gib": 7.742
+  },
+  "CountSite": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.512,
+    "minimum_available_gib": 7.753
+  },
+  "NamePool": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.87,
+    "peak_job_commit_gib": 0.509,
+    "minimum_available_gib": 7.735
+  },
+  "LayoutBound": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.25,
+    "peak_job_commit_gib": 0.496,
+    "minimum_available_gib": 7.74
+  },
+  "Extend": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.506,
+    "minimum_available_gib": 7.742
+  },
+  "Search": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.507,
+    "minimum_available_gib": 7.747
+  },
+  "Stopping": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.516,
+    "minimum_available_gib": 7.759
+  },
+  "TestVolume": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.766
+  },
+  "UniformBudget": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.503,
+    "minimum_available_gib": 7.775
+  },
+  "Reduction": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.53,
+    "minimum_available_gib": 7.752
+  },
+  "Tariff": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.508,
+    "minimum_available_gib": 7.735
+  },
+  "PairOff": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.24,
+    "peak_job_commit_gib": 0.505,
+    "minimum_available_gib": 7.742
+  },
+  "Keep": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.502,
+    "minimum_available_gib": 7.738
+  },
+  "Representatives": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.734
+  },
+  "Screen": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.04,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.738
+  },
+  "Allocation": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.13,
+    "peak_job_commit_gib": 0.513,
+    "minimum_available_gib": 7.721
+  },
+  "Pending": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.85,
+    "peak_job_commit_gib": 0.511,
+    "minimum_available_gib": 7.695
+  },
+  "Filling": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.513,
+    "minimum_available_gib": 7.726
+  },
+  "Promote": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.512,
+    "minimum_available_gib": 7.729
+  },
+  "BlockEvent": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.83,
+    "peak_job_commit_gib": 0.514,
+    "minimum_available_gib": 7.733
+  },
+  "Joint": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.63,
+    "peak_job_commit_gib": 0.513,
+    "minimum_available_gib": 7.718
+  },
+  "SupplyFormula": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.523,
+    "minimum_available_gib": 7.733
+  },
+  "Span": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.35,
+    "peak_job_commit_gib": 0.506,
+    "minimum_available_gib": 7.744
+  },
+  "Sponsor": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.514,
+    "minimum_available_gib": 7.72
+  },
+  "Reuse": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.712
+  },
+  "Expansion": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.62,
+    "peak_job_commit_gib": 0.521,
+    "minimum_available_gib": 7.714
+  },
+  "Influence": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.44,
+    "peak_job_commit_gib": 0.511,
+    "minimum_available_gib": 7.665
+  },
+  "Reading": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.69,
+    "peak_job_commit_gib": 0.518,
+    "minimum_available_gib": 7.706
+  },
+  "MaskError": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.42,
+    "peak_job_commit_gib": 0.52,
+    "minimum_available_gib": 7.705
+  },
+  "Construction": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.85,
+    "peak_job_commit_gib": 0.515,
+    "minimum_available_gib": 7.69
+  },
+  "Finite": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.65,
+    "peak_job_commit_gib": 0.51,
+    "minimum_available_gib": 7.703
+  },
+  "Scaling": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.75,
+    "peak_job_commit_gib": 0.503,
+    "minimum_available_gib": 7.7
+  },
+  "Absorb": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.65,
+    "peak_job_commit_gib": 0.52,
+    "minimum_available_gib": 7.712
+  },
+  "Choices": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.43,
+    "peak_job_commit_gib": 0.525,
+    "minimum_available_gib": 7.712
+  },
+  "Scaled": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.45,
+    "peak_job_commit_gib": 0.521,
+    "minimum_available_gib": 7.716
+  },
+  "Surplus": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.64,
+    "peak_job_commit_gib": 0.517,
+    "minimum_available_gib": 7.72
+  },
+  "Main": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.25,
+    "peak_job_commit_gib": 0.523,
+    "minimum_available_gib": 7.672
+  },
+  "Envelope": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 2.84,
+    "peak_job_commit_gib": 0.532,
+    "minimum_available_gib": 7.615
+  },
+  "Structural": {
+    "exit_code": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.22,
+    "peak_job_commit_gib": 0.531,
+    "minimum_available_gib": 7.567
+  }
+}

@@ -1,0 +1,225 @@
+\documentclass[11pt]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\hypersetup{pdftitle={Nondeterministic Circuit Lower Bounds for Sparse Gap-MCSP},
+pdfauthor={James W. E. Kavanagh}}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\TV}{\mathrm{TV}}
+\title{\textbf{Nondeterministic Circuit Lower Bounds\\for Sparse Gap-MCSP}}
+\author{James W. E. Kavanagh}
+\date{\small Preprint, 30 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove a lower bound of $(83/40-o(1))N$ binary gates for sparse Gap-MCSP with arbitrary finite existential witnesses. The bound holds for all sixteen outer masks. For $N=2^n$ the YES threshold $L$ may fall below $n$ by $o(n)$ and the first rejected size $U$ need only satisfy $U\log(n+U)=o(N)$. This includes exact MCSP at $n-1$. The proof counts solutions with a witness fixed separately at each accepted word. It recovers shared values by local changes of coordinates and uses affine equations to control the variables still read twice.
+For normalized verifiers of size at most $(83/40+o(1))N$, the excess raw reads above two per input sum to $o(N)$ and the total number of witness reads is at most $(9/40+o(1))N$. The two constraints come from different counts on the same circuit. Lean verifies the gate bound and the joint structural statement from the circuit and promise definitions.
+\end{abstract}
+\clearpage
+
+\section{Existential verification of small tables}
+A short description of a truth table gives a natural witness for its small circuit size. Even if a verifier can consult arbitrarily many witness bits, how many gates must it spend checking the table? The deterministic lower bounds of~\cite{wi,th,ca} address the case without witnesses. Fixing a successful witness in a nondeterministic verifier may leave only a single accepted word, destroying the local variation used in deterministic arguments.
+
+\paragraph{Why count verification gates?}
+Even a verifier that reads every entry once need only pay about one gate per entry to combine the inputs. To force a second linear contribution one must explain why combining entries destroys information that the verifier needs later. Here the difficulty is particularly acute. A witness can describe the entire table, and a successful witness can be arbitrarily unlikely under uniform guessing. Yet every NO table must fail for \emph{every} witness. We use this asymmetry twice. We count alternatives while holding one witness fixed, then compare local events across tables without imposing any common witness.
+
+\paragraph{Where the bound applies.}
+On their common deterministic range the coefficients of Thistlethwaite~\cite{th}, this paper and Cappello~\cite{ca} are approximately $2.058$, $2.075$ and $2.135$, respectively, as limiting lower bounds. Our main point is that the middle bound survives arbitrary existential projection. It also covers thresholds such as $L=n-\lfloor\sqrt n\rfloor$ and $U=\lfloor 2^n/n^2\rfloor$ simultaneously, outside both ends of Cappello's stated range for any fixed parameter. A different route for nondeterministic circuits uses a large rectangle-free set~\cite{fr,fl}. Its density requirement fails here even if we accept every word in the gap. Section~\ref{comparisons} gives the precise comparisons.
+
+\paragraph{Model.}
+Let $N=2^n$. Use any bijection between the raw positions and $\bits^n$. The inner size of a table is the fewest binary gates computing it on the $n$ address bits, with free constants and one unsigned output wire. An outer verifier reads the $N$ table bits and any finite number of additional Boolean sources. Its projected set $A$ consists of the words for which some setting of those sources gives output one. The setting can depend on the entire word. In both circuits a gate applies any Boolean mask to two ordered earlier wires, possibly equal. Fanout is free. In the outer circuit any unary output map is free, and phases on pins can be absorbed in masks. Count both pins. Write $G$ for the outer gate count. All logarithms are binary.
+
+For integer thresholds $0\le L(n)<U(n)$, write $\mathrm{CC}(x)$ for the inner size and $V(x,z)$ for the verifier with witness $z\in\bits^w$. We require
+\[
+ \mathrm{CC}(x)\le L\ \Longrightarrow\ \exists z\, V(x,z)=1,\qquad
+ \mathrm{CC}(x)\ge U\ \Longrightarrow\ \forall z\, V(x,z)=0 .
+\]
+The intermediate sizes are unconstrained. The length $w$ may be any nonnegative integer, including zero.
+\begin{theorem}\label{main}
+Suppose $(n-L)_+=o(n)$ and $U\log(n+U)=o(N)$. For every integer $D>0$, eventually every verifier satisfies
+\[
+ (83D-1)N\le40DG.
+\]
+For every normalized verifier one has the refinement
+\[
+ (83D-1)N+37DQ\le40DG,\qquad Q=\sum_{i=1}^N(r_i-2)_+,
+\]
+where $r_i$ counts raw reads, including a terminal use.
+\end{theorem}
+Delete dead gates and absorb unary operations into masks and output phases. In a normalized chain each definition has at least one use and contains at most one binary operation. The final expression has no binary operation. Normalization preserves the entire function of raw and witness inputs and never increases size. From here on $G$ denotes the binary area of the chain being measured. All read counts refer to that same chain. They need not be invariant under a change of representation.
+
+The cutoff in $n$ can depend on $L,U,D$ and precedes the choice of ordering, witness length, size and verifier. Setting $U=L+1$ gives exact MCSP. The theorem includes $L=n-1$ as well as the separated thresholds above.
+
+\subsection*{What a verifier near the bound can read}
+A witness contributes to the cost through its input occurrences. For witness bit $j$ let $w_j$ count uses and put
+\[
+ B=\sum_{j:w_j>0}\max\{1,\lfloor w_j/2\rfloor\},\qquad
+ R_{\rm wit}=\sum_j w_j .
+\]
+A bit used three times contributes one to $B$ and three to $R_{\rm wit}$. This is the worst ratio. Indeed $r\le3\max\{1,\lfloor r/2\rfloor\}$ for every positive integer $r$. No charge applies to unused bits.
+
+\begin{corollary}[Joint read bounds]\label{joint}
+Under the hypotheses of Theorem~\ref{main}, every family of normalized verifiers with $G=O(N)$ satisfies
+\[
+ G\ge\max\left\{\frac{83N+37Q}{40},\ 2N+Q+B\right\}-o(N).
+\]
+If $G\le(83/40+o(1))N$, then
+\[
+ Q=o(N),\qquad B\le(3/40+o(1))N,\qquad
+ R_{\rm wit}\le(9/40+o(1))N .
+\]
+\end{corollary}
+These are simultaneous limits on two types of use. Each additional raw read beyond two increases the first lower bound by $37/40$ of a gate. The second charges both excess raw reads and witness credit. Adding the two surcharges to the stronger baseline would count some of the same gates twice. The conclusion concerns any family approaching the lower bound. It does not assert that such a family exists.
+
+\begin{proof}
+Fix integers $C\ge0$ and $D>0$. For all sufficiently large $n$, uniformly for every normalized verifier with $G\le CN$, we claim
+\begin{equation}\label{jointfinite}
+ D\max\{83N+37Q,40(2N+Q+B)\}\le40DG+N .
+\end{equation}
+The first term follows from Theorem~\ref{main}. For the second, the shorter argument in Appendix~\ref{short} gives
+\[
+ T(2N+Q+B)\le TG+G+2N .
+\]
+Take $T=40D(C+2)$, use $G+2N\le(C+2)N$ and cancel $C+2$. Fixing a linear ceiling before letting $D$ grow proves the first assertion.
+
+For the second assertion impose $40EG\le83EN+N$ with $E=6D$. This holds eventually for each fixed $D$ under the stated upper bound and implies $G\le3N$. Apply~\eqref{jointfinite} with $C=3$ and precision $E$. Subtraction gives
+\[
+ 37EQ\le2N,\qquad 40E(Q+B)\le3EN+2N .
+\]
+Since $R_{\rm wit}\le3B$, we obtain
+\[
+ DQ\le N,\qquad 40DB\le3DN+N,\qquad
+ 40DR_{\rm wit}\le9DN+N .
+\]
+These inequalities for every fixed $D>0$ are the claimed asymptotics. The family is fixed before any precision is chosen. For arbitrary circuits one may normalize once at each length and then apply the result to that family.
+\end{proof}
+
+\subsection*{How the proof works}
+\textbf{Find local variation inside a small set.}
+Listing small circuits gives a short catalog for all of $A$. On the other hand, a random linear hash followed by a small lookup table gives YES instances on which any fixed number of entries look almost like independent coin flips. These claims concern different objects. The catalog limits the number of possible words, while the law can put most of its mass on a small part of the catalog.
+
+\textbf{Turn single reads into predictions.}
+Cut the circuit at shared wires. Within a tree, try to solve backwards for the raw bits used only there. If many separate trees allowed two choices, combining the choices would overflow the catalog with just one witness. Thus most of these bits must be predictable from the remaining wires. A prediction can itself reveal a shared wire, as the example below illustrates.
+
+\textbf{Charge the remaining reads.}
+After recovering shared wires, many remaining variables occur at most twice in the tests. Local changes that leave the tests unchanged again risk producing too many words. Where such changes are scarce, affine equations certify the outputs of the test pieces. Too few equations would leave too many solutions. The resulting inequality~\eqref{readbound} and the accounting in~\eqref{price} give, up to lower-order errors,
+\[
+ 6N\le 80(S-X)+6Q\le80(G-2N)-74Q .
+\]
+Here $X$ counts single reads and $S$ pays for sharing and auxiliary inputs. This is the source of both the gain $6/80$ above two and the coefficient $74/80$ of the excess.
+
+\paragraph{Worked example: recovering a shared wire.}
+Suppose a tree demands $x\oplus(z\oplus a)=1$, where $x$ is private, $a$ is a known raw bit and $z$ is the sole unknown shared wire. Then $x=f(z)=1\oplus a\oplus z$. For $a=0,x=0$ we get $f(0)=1$ and recover $z=x\oplus f(0)=1$. For $a=1$ the same rule leaves $x$ unchanged. Replacing $x$ by this proxy is a permutation for each fixed $a$, so it preserves the fair law. A prediction $x=a\wedge z$ reveals nothing when $a=0$. In that case $x=1$ would force a prediction error, an event of probability $1/4$ on fair $(a,x)$. This is why the argument counts errors on observable coordinates instead of conditioning on the unknown wire.
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\hline
+Symbol & Meaning throughout the main argument\\ \hline
+$n,N$ & Address length and number $2^n$ of table entries\\
+$L,U$ & Last mandatory YES size and first mandatory NO size\\
+$A,M$ & Projected acceptance set and upper bound on $\log |A|$\\
+$G,Q$ & Binary area and excess raw reads in the indicated circuit\\
+$B,R_{\rm wit}$ & Witness credit and total witness reads in Corollary~\ref{joint}\\
+$D$ & Precision parameter in Theorem~\ref{main}\\
+$X,D_2$ & Numbers of raw inputs read once and twice, respectively\\
+$S$ & Shared fanout surplus plus witness and constant reads\\
+$P,V$ & Recovered wires with at most two or more than two test uses\\
+$v,Y$ & Ordinary variable count $D_2+P$ and remaining prediction count\\
+$K,k,b$ & Tree cutoff, naming rounds and auxiliary passes in Section~\ref{sec:surplus}\\
+\hline
+\end{tabular}
+\end{center}
+The hash construction later uses $b$ locally for its output length. Lean writes $s=U-1$, so the gap is exact when $s=L$.
+
+\paragraph{Reading guide.}
+Theorem~\ref{main} and Corollary~\ref{joint} are the verified application. Theorems~\ref{strong} and~\ref{sharp} present the wider mathematical argument. The finite parameters below connect the application to Lean. Appendix~\ref{short} gives a shorter proof of the leading coefficient two and the witness estimate used for large normalized circuits. Readers seeking the shorter route can skip from the first elimination to the hash construction and the appendix.
+
+\input{Reduction}
+\input{ReadTwice}
+
+\section{The sharp threshold for locally uniform tables}
+We now derive the two input properties used in Section~\ref{sec:surplus}. The first concerns only the YES threshold $L$.
+
+\begin{theorem}\label{sharp}
+There exists a sequence of laws supported on tables of inner size at most $L$ whose marginals converge in total variation to independent fair bits uniformly over each fixed number of distinct sites if and only if $(n-L)_+=o(n)$.
+\end{theorem}
+\begin{proof}
+For necessity choose $k$ disjoint edges in direction $i$ of the address cube. Failure to depend on $i$ implies equal values on every pair. Its probability is therefore at most $2^{-k}+o(1)$ uniformly in $i$. A circuit of size $L$ can depend on at most $L+1$ address bits by counting slots in its output cone. Summing over directions gives $L+1\ge n(1-2^{-k}-o(1))$. Let $k$ grow after taking the limit.
+
+For sufficiency choose $b=\lfloor(\log n)/3\rfloor$ and reserve
+\[
+ H=b2^b+3(2^b-1),\qquad q=\max(0,n+H-L).
+\]
+Eventually $H\le L$ and $q=o(n)$. In cyclic order omit the first $q$ address coordinates after a uniform rotation. Assign each remaining coordinate an independent uniform column in $\bits^b$. Hash by the resulting binary linear map, then apply an independent uniform lookup table on $b$ bits.
+
+To implement this map, group the retained coordinates by column. Starting at zero, compute the parity in each group using one XOR per coordinate, at most $n-q$ gates in total. Each of the $b$ hash outputs XORs at most $2^b$ group values. A multiplexer with control $v$ and data $u,w$ is $(v\wedge u)\vee(\neg v\wedge w)$. The second conjunction is a single allowed mask. Hence a complete lookup tree costs $3(2^b-1)$ gates and the total is at most $n-q+H\le L$.
+
+For two distinct addresses choose one differing coordinate. Its omission probability is $q/n$, since precisely $q$ rotations omit it. If retained, its independent column makes the hash difference uniform. Thus for any $j$ distinct sites the total variation distance to independent fair bits is at most
+\[
+ \binom j2(q/n+2^{-b}).
+\]
+Indeed conditional on distinct hash outputs the lookup values are independent fair bits. This proves sufficiency.
+\end{proof}
+
+\paragraph{Exact and gap versions.}
+Accept every table of size at most $L$ and reject every table of size at least $U>L$, with arbitrary behavior between, using integer thresholds. Pad circuits of size less than $U$ to exactly $s=U-1$ gates by adding unused gates, leaving the output unchanged. Each pin and the output have at most $a=n+s+2$ choices. Allowing both pins to coincide gives at most $a(16a^2)^s$ descriptions. With $h=\lceil\log a\rceil$ we may take the following integer upper bound on the log size of the projected set,
+\[
+ M=h+(4+2h)s.
+\]
+The hypotheses of Theorem~\ref{main} give $M=o(N)$. Theorem~\ref{sharp} supplies the required laws on accepted words. Applying Theorem~\ref{strong} with slack smaller than $1/D$ in the inequality for $40G/N$ proves Theorem~\ref{main}. Equivalently, any infinite sequence violating the conclusion would contradict the same argument on that subsequence.
+
+\paragraph{A finite choice of parameters.}
+Here is the route used by the formal proof. Set all three cutoffs to $K=4336D$ and suppose $K\le N$ and $G\le3N$. Put $\Delta=\lfloor N/K\rfloor+1$, $W=2K+1$ and $\ell=W(2W+1)(W^2+1)^K$. The number $C_*$ of cuts is at most $3\Delta$. Stop naming at a batch bound $\Delta$ and allow $4\Delta$ waiting labels. Write $C$ for the exception bound in the naming argument and $\epsilon$ for the uniform event error through order $\ell$. With $K$ fixed, $C,R,E_K$ (using the recursive upper bound) are $O_K(M+N\epsilon)$. The prediction loss is bounded by
+\[
+  2C_*+9\Delta+8(R+81E_K).
+\]
+Thus sufficiently small $M/N$ and $\epsilon$ make the loss at most $16\Delta$ and $M,C\le\Delta$. The same choice can meet the residual lemma's error allowance since its width is fixed. In the formal proof \texttt{Scale.scale} specifies a sufficient reciprocal tolerance for both ratios. For this fixed tolerance the grouped hash can use a fixed sufficiently large $b$ followed by sufficiently large $n$, by the collision estimate above.
+
+For clarity, put $e=16\Delta$, and let $D_2$ count twice-read inputs. In~\eqref{names} the error is at most $e$. Use Lemma~\ref{finiteResidual} with $a=\Delta$ and $v=D_2+P$. In~\eqref{price} the extra cost is at most $I=52C_*+66(M+C+4\Delta)$. Substitution gives
+\begin{align*}
+6N &\le 6X+6D_2+6Q+6M\\
+   &\le 80(S-X)+6Q+86e+12M+30\Delta+I .
+\end{align*}
+With~\eqref{counts} the total error before division by two is at most $86e+172M+80+30\Delta+I$. Since $2M+1+\Delta\le e$, we may use the following conservative rounding from the formal calculation.
+\[
+ 83N+37Q\le40G+101(16\Delta)+52C_*+66(M+C+4\Delta)
+ \le40G+2168\Delta .
+\]
+Since $K\Delta\le2N$, this gives the stated integer inequalities. For an arbitrary verifier normalize first without increasing size, discarding the nonnegative excess term. The gate-only conclusion is immediate above $3N$.
+
+For the normalized refinement at $G\ge3N$, the general argument in Theorem~\ref{strong} already suffices. The formal proof instead uses the estimate in Appendix~\ref{short} $(2N+Q)T\le G(T+1)+2N$ for fixed positive integer $T$ and all sufficiently large $n$. Set $T=185D$. Subtract its upper bound on $185DQ$ from $200DG-5(83D-1)N$. The difference is $(15D-1)(G-3N)\ge0$, as required. This use of the estimate in Appendix~\ref{short} discards its witness credit.
+
+\section{Scope and comparisons}\label{comparisons}
+Wittcop~\cite{wi} proves a deterministic $(2-o(1))N$ bound for exact MCSP at $n-1$. Thistlethwaite~\cite[Theorems 1.1--1.2 and Corollary 1.4]{th} obtains every rational coefficient below $2+(\log 7-2)/14$ over the full outer binary basis. His exact range is $\lceil n^{5/3}\rceil\le s\le 2^{n-\lfloor n/k\rfloor}$ for fixed integer $k\ge2$, with a further lower endpoint of order $n^{8/5}$ depending on the coefficient. His gap uses $t=2^{\lfloor\beta n\rfloor}$, YES through $\lfloor t/(cn)\rfloor$ and NO strictly above $t$ for rational $0<\beta<1$ and integer $c\ge1$. His probabilistic extension allows YES error at most $1/N$ and perfect rejection. He also considers a De Morgan inner measure. In his full binary inner convention a standalone constant costs one. With a positive threshold the accepted sets agree with our convention, since internal constants can be absorbed. His gap corresponds to $U=t+1$ here.
+
+Pei~\cite{pei} reports $(5/2-o(1))N$ with free negations and binary AND and OR as the outer gates, for $L\ge n^2$ in the sparse range. His rare-success condition allows log inverse success $o(\min\{L/n,\sqrt{L\log L}\})$. Our outer basis includes parity. Cappello~\cite[Theorem 1]{ca} reports every rational coefficient below $1943/910$ for deterministic full-binary separators with $n-1\le L\le U-1\le 2^{n-\lfloor n/k\rfloor}$ for fixed $k\ge2$. Thus the coefficient $83/40$ falls below that deterministic result on the overlap. His parity change of coordinates preserves the size of the acceptance set. A witness-dependent change can fail to preserve projected size. For instance, the relation $x\oplus w=0$ projects onto both values of $x$. Replacing $x$ by $y=x\oplus w$ leaves only $y=0$, although each fixed-$w$ transformation is a bijection. This obstruction concerns a direct transfer of the argument.
+
+Morizumi's $3(n-1)$ parity result~\cite{mo} excludes the parity masks. The frontier method permits arbitrary witnesses~\cite{fr}. Its dense rectangle-free hypothesis~\cite{fl} requires at least $2^{N-o(N)}$ accepted Boolean words. Here every legal projection has at most $2^{o(N)}$. Our argument uses local uniformity on a sparse set instead. We make no priority claim. The result is linear and has no implication separating P from NP.
+
+\paragraph{Formal scope.}
+Corollary~\ref{joint} is proved in \texttt{Structural.lean}. The declarations \texttt{jointBound} and \texttt{nearReads} are the uniform statements at fixed precision. The declaration \texttt{family} quantifies over an eventually valid normalized family, allowing witness length and ordering to vary with $n$. The choice in \texttt{normalizeFamily} is independent of precision. The terms \texttt{Joint}, \texttt{Ceiling} and \texttt{ReadBounds} use the integer inequalities displayed in the proof.
+
+
+The Lean proofs of Theorem~\ref{main} are in the namespace \texttt{Sparse.Surplus}. The declarations \texttt{leading} and \texttt{allSizes} give the two inequalities. The declaration \texttt{envelope} supplies one normalization satisfying both estimates. The proofs use integer counts and finite weighted laws. The quantified precision in \texttt{Near} and \texttt{SparseCut} is equivalent to the two little-oh hypotheses. For the latter take the least $h$ with $n+s+2\le2^h$ and compare $(s+1)h$ to $U\log(n+U)$. The general asymptotic formulation of Theorem~\ref{strong} and the limiting characterization in Theorem~\ref{sharp} are mathematical exposition. The code proves the finite estimates needed for the application directly. The package maps the estimates to declarations and records the toolchain and axiom audit.
+
+\paragraph{AI disclosure.}
+OpenAI Codex assisted with mathematical development, adversarial checking, literature review, writing, Lean proofs and verification. Codex also assisted with consolidation and the read-bound corollary. The AI-assisted audit is separate from external peer review. The computational checks cover the formal statements. The exposition, comparison with prior work and assessment of significance require separate human judgment.
+
+\appendix
+\input{Appendix}
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{ca} D. Cappello. \href{https://hexagonmath.org/pdf/2612.12398v1}{Circuit Lower Bounds for Sparse MCSP and Gap-MCSP in the Full Binary Basis}. Hexagon 2612.12398v1, 30 December 2026.
+\bibitem{th} T. Thistlethwaite. \href{https://www.alphaxiv.org/abs/2612.circuit-lower-bounds-sparse-mcsp}{Unrestricted Circuit Lower Bounds Beyond $2N$ for Exact Sparse MCSP and Gap-MCSP}. Preprint, 2026.
+\bibitem{mo} H. Morizumi. \href{https://arxiv.org/abs/1504.06731}{Lower Bounds for the Size of Nondeterministic Circuits}. arXiv 1504.06731, 2015.
+\bibitem{fl} CSLib Frontier. \href{https://www.cslib.io/cslib-frontier/CslibFrontier/Computability/Circuit/Frontier/LowerBound.html}{The frontier lower bound}. See \texttt{DenseRectangleFree}.
+\bibitem{fr} CSLib Frontier. \href{https://www.cslib.io/cslib-frontier/CslibFrontier/Computability/Circuit/Frontier/Nondeterministic.html}{The frontier lower bound for nondeterministic circuits}. Lean documentation.
+\bibitem{wi} J. A. Wittcop. \href{https://www.academia.edu/180415409/2N_Circuit_Lower_Bounds_for_the_Minimum_Circuit_Size_Problem}{$2N$ Circuit Lower Bounds for the Minimum Circuit Size Problem}. Manuscript, November 2026.
+\bibitem{pei} Y. R. Pei. \href{https://peabrane.github.io/files/papers/sparse-mcsp-gate-bound.html}{A 5/2 Gate Lower Bound for Sparse MCSP over the De Morgan Basis}. Manuscript, December 2026.
+\end{thebibliography}
+\end{document}
