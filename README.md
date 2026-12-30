@@ -2,7 +2,7 @@
 
 **James W. E. Kavanagh** · Preprint and Lean verification package v1.0.0
 
-[Preprint](Sparse.pdf) · [Release](https://github.com/jwekavanagh/sparse-gap-mcsp/releases/tag/v1.0.0) · [Verification ZIP](https://github.com/jwekavanagh/sparse-gap-mcsp/releases/download/v1.0.0/sparse-gap-mcsp-1.0.0.zip) · [Release checksums](https://github.com/jwekavanagh/sparse-gap-mcsp/releases/download/v1.0.0/SHA256SUMS)
+[alphaXiv preprint](https://www.alphaxiv.org/abs/2612.nondeterministic-circuit-lower-bounds-gap-mcsp) · [DOI](https://doi.org/10.83249/v9gw-3r43) · [PDF](Sparse.pdf) · [Release](https://github.com/jwekavanagh/sparse-gap-mcsp/releases/tag/v1.0.0) · [Verification ZIP](https://github.com/jwekavanagh/sparse-gap-mcsp/releases/download/v1.0.0/sparse-gap-mcsp-1.0.0.zip) · [Release checksums](https://github.com/jwekavanagh/sparse-gap-mcsp/releases/download/v1.0.0/SHA256SUMS)
 
 Appendix A gives a shorter proof of the leading coefficient two and the witness-read tradeoff. The [audit](AUDIT.md), [proof map](CORRESPONDENCE.md) and [literature comparison](LITERATURE.md) describe the scope of the result.
 
@@ -76,7 +76,21 @@ Omit --only-cached on the first run if bundle downloads are needed. Bundle and f
 
 ## Citation
 
-James W. E. Kavanagh. *Nondeterministic Circuit Lower Bounds for Sparse Gap-MCSP*. Preprint, 2026. Cite the verification software separately as version 1.0.0. See [CITATION.cff](CITATION.cff) and [BibTeX](citation.bib).
+James W. E. Kavanagh. *Nondeterministic Circuit Lower Bounds for Sparse Gap-MCSP*. [alphaXiv preprint](https://www.alphaxiv.org/abs/2612.nondeterministic-circuit-lower-bounds-gap-mcsp), 30 December 2026. DOI [10.83249/v9gw-3r43](https://doi.org/10.83249/v9gw-3r43).
+
+```bibtex
+@misc{kavanaghSparseGap,
+  author = {Kavanagh, James W. E.},
+  title = {{Nondeterministic Circuit Lower Bounds for Sparse Gap-MCSP}},
+  year = {2026},
+  publisher = {alphaXiv},
+  note = {Preprint},
+  doi = {10.83249/v9gw-3r43},
+  url = {https://www.alphaxiv.org/abs/2612.nondeterministic-circuit-lower-bounds-gap-mcsp}
+}
+```
+
+For the Lean verification software, cite [version 1.0.0](https://github.com/jwekavanagh/sparse-gap-mcsp/releases/tag/v1.0.0) separately. The DOI identifies the manuscript. [citation.bib](citation.bib) contains both entries, and [CITATION.cff](CITATION.cff) lists the preprint as the preferred citation.
 
 ## Licensing
 
